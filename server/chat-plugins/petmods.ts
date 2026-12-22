@@ -8,6 +8,7 @@
 
 import { FS } from '../../lib';
 import { RUBBA_DUB_SUB_MOVES } from '../../data/mods/gen9halloween/rulesets';
+import { Mutations } from '../../data/mods/gen9ccapm26/scripts';
 
 function formatMove(move: Move | string, format: Format) {
 	const dex = Dex.forFormat(format);
@@ -72,7 +73,7 @@ export const commands: Chat.ChatCommands = {
 	petmodrandbats(target, room, user, connection, cmd) {
 		if (!target || cmd === 'petmodrandbats') return this.parse(`/help petmodrandbats`);
 		const format = Dex.formats.get(Dex.getAlias(Dex.toID(cmd)) || cmd);
-		if (!format.exists) return this.errorReply(`No format named "${cmd}" was found.`);
+		if (!format.exists) return this.errorReply(`No format named "${cmd}" was found. Please report this error to <username>iforgetwhyimhere</username>.`);
 
 		if (!this.runBroadcast()) return;
 
@@ -138,5 +139,43 @@ export const commands: Chat.ChatCommands = {
 		`/pmlc [pokemon] - Shows sets of a Pokemon in the Pet Mod Leader's Choice`,
 		`/chatbats [pokemon] - Shows sets of a Pokemon in [Gen 9] Chatbats.`,
 		`/halloadvent [pokemon] - Shows sets of a Pokemon in [Gen 9] Pet Mods's Halloween! Random Battle`,
+	],
+	ccapm26: 'mutation',
+	mutations(target, room, user, connection, cmd) {
+		if (!target) {
+			this.errorReply(`No Pokemon was specified.`);
+			return this.parse(`/help mutation`);
+		}
+		const poke = Dex.species.get(target);
+		if (!poke.exists) return this.errorReply(`The Pokemon ${target} does not exist.`);
+		// check its baseSpecies too, for other formes
+		const entry = Mutations[poke.id] || Mutations[toID(poke.baseSpecies)];
+		if (!entry) return this.errorReply(`No Mutations were found for ${poke.name}.`);
+
+		if (!this.runBroadcast()) return;
+
+		let buf = `<strong>Mutations for ${entry.pokemon}</strong>`;
+		let currentPath = 0;
+		for (const [key, mutation] of Object.entries(entry.mutations)) {
+			if (mutation.path !== currentPath) {
+				currentPath = mutation.path!;
+				const hasPaths = Object.values(entry.mutations).some(m => m.path !== mutation.path);
+				if (hasPaths) {
+					buf += `<hr /><strong>Path ${key.charAt(0)}${mutation.pathName ? `: ${mutation.pathName}` : ''}</strong>`;
+				} else {
+					buf += `<hr />`;
+				}
+				if (mutation.item) buf += `<br /><em>Required item: ${mutation.item}</em>`;
+			} else {
+				buf += `<br />`;
+			}
+			buf += `<br /><strong>${key.charAt(1)}. ${mutation.name}</strong>`;
+			buf += `<br /><u>Trigger:</u> ${mutation.trigger ? mutation.trigger : 'None listed'}`;
+			buf += `<br /><u>Effect:</u> ${mutation.effect}`;
+		}
+		this.sendReplyBox(`<div style="max-height: 320px; overflow-y: auto">${buf}</div>`);
+	},
+	mutationshelp: [
+		`/mutations [pokemon] - Shows the Mutations for a Pokemon in [Gen 9] Maximum Mutation.`,
 	],
 };

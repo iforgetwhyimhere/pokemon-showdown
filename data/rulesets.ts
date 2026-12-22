@@ -89,6 +89,16 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 			'Species Clause', 'Nickname Clause', 'OHKO Clause', 'Evasion Moves Clause', 'Overflow Stat Mod',
 		],
 	},
+	standardpetmods: {
+		effectType: 'ValidatorRule',
+		name: "Standard Petmods",
+		desc: "The standard ruleset for all Smogon Pet Mods.",
+		ruleset: [
+			'Standard AG',
+			'Species Clause', 'Nickname Clause', 'OHKO Clause', 'NatDex Mod',
+		],
+		unbanlist: ['Petmod'],
+	},
 	standardnatdex: {
 		effectType: 'ValidatorRule',
 		name: 'Standard NatDex',

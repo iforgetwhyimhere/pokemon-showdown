@@ -1,0 +1,634 @@
+{
+	"appletun": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Body Press", "Apple Acid", "Leech Seed", "Dragon Pulse"],
+				"abilities": ["Thick Fat"],
+				"items": ["Petaya Berry"]
+			}
+		]
+	},
+	"banette": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Throat Chop", "Poltergeist", "Thunder Wave", "Encore"],
+				"abilities": ["Frisk"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"ledian": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Drain Punch", "Mach Punch", "U-turn", "Power-Up Punch"],
+				"abilities": ["Iron Fist"],
+				"items": ["Punching Glove"]
+			}
+		]
+	},
+	"snom": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Bug Buzz", "Fairy Wind", "Substitute", "Icy Wind"],
+				"abilities": ["Ice Scales"],
+				"items": ["Eviolite"]
+			}
+		]
+	},
+	"cramorant": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Roost", "Surf", "Hurricane", "Ice Beam"],
+				"abilities": ["Gulp Missile"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"garbodor": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Stomping Tantrum", "Frustration", "Toxic", "Curse"],
+				"abilities": ["Weak Armor"],
+				"items": ["Black Sludge"]
+			}
+		]
+	},
+	"meowth": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Fake Out", "Gunk Shot", "Knock Off", "Iron Tail"],
+				"abilities": ["Technician"],
+				"items": ["Eviolite"]
+			}
+		]
+	},
+	"keldeo": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Flip Turn", "Surf", "Secret Sword", "Air Slash"],
+				"abilities": ["Justified"],
+				"items": ["Choice Specs"]
+			}
+		]
+	},
+	"slowbro": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Slack Off", "Teleport", "Scald", "FutureSightBodyPress"],
+				"abilities": ["Regenerator"],
+				"items": ["HeavyDutyBootsRockyHelmet"]
+			}
+		]
+	},
+	"lilliganthisui": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Victory Dance", "Leaf Blade", "Close Combat", "Sleep Powder"],
+				"abilities": ["Hustle"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"trapinch": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Earthquake", "Stone Edge", "First Impression", "Superpower"],
+				"abilities": ["Arena Trap"],
+				"items": ["Choice Band"]
+			}
+		]
+	},
+	"copperajah": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Heavy Slam", "Heat Crash", "Body Press", "Iron Defense"],
+				"abilities": ["Sheer Force"],
+				"items": ["Air Balloon"]
+			}
+		]
+	},
+	"flygon": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Earth Power", "Bug Buzz", "Alluring Voice", "Dragon Pulse"],
+				"abilities": ["Levitate"],
+				"items": ["Covert Cloak"]
+			}
+		]
+	},
+	"vanilluxe": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Aurora Veil", "Blizzard", "Freeze-Dry", "Water Pulse"],
+				"abilities": ["Snow Warning"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"meganium": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Earth Power", "Weather Ball", "Solar Beam", "Synthesis"],
+				"abilities": ["Overgrow"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"luxray": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Supercell Slam", "Play Rough", "Facade", "Volt Switch"],
+				"abilities": ["Guts"],
+				"items": ["Flame Orb"]
+			}
+		]
+	},
+	"seismitoad": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Stealth Rock", "Earthquake", "Knock Off", "Toxic"],
+				"abilities": ["Water Absorb"],
+				"items": ["Leftovers"]
+			},
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Liquidation", "Earthquake", "Power Whip", "Knock Off"],
+				"abilities": ["Swift Swim"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"lunatone": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Cosmic Power", "Meteor Beam", "Psyshock", "Earth Power"],
+				"abilities": ["Levitate"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"buzzwole": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Roost", "Power-Up Punch", "Close Combat", "Leech Life"],
+				"abilities": ["Beast Boost"],
+				"items": ["Liechi Berry"]
+			}
+		]
+	},
+	"trubbish": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Dark Pulse", "Toxic", "Spikes", "Clear Smog"],
+				"abilities": ["Aftermath"],
+				"items": ["Griseous Core"]
+			}
+		]
+	},
+	"clodsire": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Earthquake", "Toxic", "Stealth Rock", "Recover"],
+				"abilities": ["Unaware"],
+				"items": ["Rocky Helmet"]
+			}
+		]
+	},
+	"carbink": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Setup",
+				"movepool": ["Body Press", "Iron Defense", "Moonblast", "Stealth Rock"],
+				"abilities": ["Clear Body"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"tatsugiri": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Support",
+				"movepool": ["Dragon Pulse", "Surf", "Rapid Spin", "Taunt"],
+				"abilities": ["Storm Drain"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"necrozma": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Meteor Beam", "Photon Geyser", "Earth Power", "Heat Wave"],
+				"abilities": ["Prism Armor"],
+				"items": ["Power Herb"]
+			}
+		]
+	},
+	"ironthorns": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Earthquake", "Wild Charge", "Stone Edge", "Ice Punch"],
+				"abilities": ["Quark Drive"],
+				"items": ["Booster Energy"]
+			}
+		]
+	},
+	"cinderace": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Support",
+				"movepool": ["Court Change", "Pyro Ball", "U-turn", "Will-O-Wisp"],
+				"abilities": ["Libero"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"regidrago": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Dragon Energy", "Draco Meteor", "Dragon Breath", "Earth Power"],
+				"abilities": ["Dragon's Maw"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"grapploct": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Circle Throw", "Liquidation", "Brutal Swing", "Bulk Up"],
+				"abilities": ["Technician"],
+				"items": ["Leftovers"]
+			},
+			{
+				"role": "Bulky Setup",
+				"movepool": ["Drain Punch", "Brutal Swing", "Octolock", "Bulk Up"],
+				"abilities": ["Technician"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"incineroar": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Double-Edge", "Knock Off", "Fake Out", "Parting Shot"],
+				"abilities": ["Intimidate"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"screamtail": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Boomburst", "Psychic Noise", "Noble Roar", "Calm Mind"],
+				"abilities": ["Protosynthesis"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"wyrdeer": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Psyshock", "Thunderbolt", "Earth Power", "Trailblaze"],
+				"abilities": ["Intimidate"],
+				"teraTypes": ["Normal"],
+				"items": ["Sticky Barb"]
+			}
+		]
+	},
+	"darkrai": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Nasty Plot", "Dark Pulse", "Focus Blast", "Sludge Bomb"],
+				"abilities": ["Bad Dreams"],
+				"items": ["Black Glasses"]
+			}
+		]
+	},
+	"ariados": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Sticky Web", "Toxic Spikes", "Poison Jab", "Knock Off"],
+				"abilities": ["Sniper"],
+				"items": ["Focus Sash"]
+			}
+		]
+	},
+	"aggron": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Body Press", "Iron Defense", "Heavy Slam", "Protect"],
+				"abilities": ["Filter"],
+				"items": ["Air Balloon"]
+			}
+		]
+	},
+	"bisharp": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Swords Dance", "Sucker Punch", "Iron Head", "X-Scissor"],
+				"abilities": ["Defiant"],
+				"items": ["Eviolite"]
+			}
+		]
+	},
+	"darmanitan": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Flare Blitz", "Earthquake", "Strength", "Bulk Up"],
+				"abilities": ["Sheer Force"],
+				"items": ["Life Orb"]
+			},
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Will-O-Wisp", "Psychic", "Flamethrower", "Grass Knot"],
+				"abilities": ["Sheer Force"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"falinks": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Close Combat", "Upper Hand", "Iron Head", "No Retreat"],
+				"abilities": ["Defiant"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"illumise": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Support",
+				"movepool": ["Bug Buzz", "Thunderbolt", "Encore", "Roost"],
+				"abilities": ["Prankster"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"hitmontop": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Triple Kick", "Triple Axel", "Rapid Spin", "Mach Punch"],
+				"abilities": ["Intimidate"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"typenull": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Crush Claw", "Thunder Wave", "Shadow Claw", "X-Scissor"],
+				"abilities": ["Battle Armor"],
+				"items": ["Eviolite"]
+			}
+		]
+	},
+	"guzzlord": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Crunch", "Dragon Tail", "Earthquake", "Heat Crash"],
+				"abilities": ["Beast Boost"],
+				"items": ["Assault Vest"]
+			}
+		]
+	},
+	"manectric": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Thunderbolt", "Flamethrower", "Volt Switch", "Switcheroo"],
+				"abilities": ["Lightning Rod"],
+				"items": ["Choice Scarf"]
+			},
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Thunderbolt", "Flamethrower", "Charge", "Volt Switch"],
+				"abilities": ["Lightning Rod"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"tornadustherian": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "AV Pivot",
+				"movepool": ["Bleakwind Storm", "Knock Off", "U-turn", "Heat Wave"],
+				"abilities": ["Regenerator"],
+				"items": ["Assault Vest"]
+			},
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Bleakwind Storm", "Focus Blast", "Heat Wave", "Nasty Plot"],
+				"abilities": ["Regenerator"],
+				"items": ["Heavy-Duty Boots"]
+			},
+			{
+				"role": "Bulky Support",
+				"movepool": ["Hurricane", "Knock Off", "U-turn", "Defog"],
+				"abilities": ["Regenerator"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"cofagrigus": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Curse", "Will-O-Wisp", "Knock Off", "Rest"],
+				"abilities": ["Mummy"],
+				"items": ["Chesto Berry"]
+			},
+			{
+				"role": "Setup Sweeper",
+				"movepool": ["Nasty Plot", "Shadow Ball", "Energy Ball", "Pain Split"],
+				"abilities": ["Mummy"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"coalossal": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Overheat", "Will-O-Wisp", "Stealth Rock", "Rapid Spin"],
+				"abilities": ["Flame Body"],
+				"items": ["Leftovers"]
+			},
+			{
+				"role": "Bulky Attacker",
+				"movepool": ["Overheat", "Scald", "Power Gem", "Rapid Spin"],
+				"abilities": ["Flame Body"],
+				"items": ["Assault Vest"]
+			}
+		]
+	},
+	"zoroarkhisui": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Hyper Voice", "Shadow Ball", "Nasty Plot", "Dark Pulse"],
+				"abilities": ["Illusion"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"weavile": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Thief", "Knock Off", "Fake Out", "Icicle Crash"],
+				"abilities": ["Pickpocket"],
+				"items": ["Normal Gem"]
+			}
+		]
+	},
+	"deoxys": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Wallbreaker",
+				"movepool": ["Psycho Boost", "Recover", "Teleport", "Superpower"],
+				"abilities": ["Pressure"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"regieleki": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Attacker",
+				"movepool": ["Extreme Speed", "Thunderbolt", "Rapid Spin", "Volt Switch"],
+				"abilities": ["Transistor"],
+				"items": ["Silk Scarf"]
+			}
+		]
+	},
+	"ditto": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Fast Support",
+				"movepool": ["Transform"],
+				"abilities": ["Imposter"],
+				"items": ["Choice Scarf"]
+			}
+		]
+	},
+	"florges": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Moonblast", "Wish", "Defog", "Aromatherapy"],
+				"abilities": ["Flower Veil"],
+				"items": ["Heavy-Duty Boots"]
+			}
+		]
+	},
+	"tinkaton": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "Bulky Support",
+				"movepool": ["Play Rough", "Gigaton Hammer", "Knock Off", "Thunder Wave"],
+				"abilities": ["Pickpocket"],
+				"items": ["Air Balloon"]
+			}
+		]
+	},
+	"tangrowth": {
+		"level": 80,
+		"sets": [
+			{
+				"role": "AV Pivot",
+				"movepool": ["Giga Drain", "Knock Off", "Earthquake", "Poison Jab"],
+				"abilities": ["Regenerator"],
+				"items": ["Assault Vest"]
+			}
+		]
+	}
+}
