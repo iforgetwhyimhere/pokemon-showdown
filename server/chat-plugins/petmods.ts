@@ -149,29 +149,36 @@ export const commands: Chat.ChatCommands = {
 		const poke = Dex.species.get(target);
 		if (!poke.exists) return this.errorReply(`The Pokemon ${target} does not exist.`);
 		// check its baseSpecies too, for other formes
-		const entry = Mutations[poke.id] || Mutations[toID(poke.baseSpecies)];
+		const entry = Mutations.Mutations[poke.id] || Mutations.Mutations[toID(poke.baseSpecies)];
 		if (!entry) return this.errorReply(`No Mutations were found for ${poke.name}.`);
 
 		if (!this.runBroadcast()) return;
 
-		let buf = `<strong>Mutations for ${entry.pokemon}</strong>`;
-		let currentPath = 0;
-		for (const [key, mutation] of Object.entries(entry.mutations)) {
-			if (mutation.path !== currentPath) {
-				currentPath = mutation.path!;
-				const hasPaths = Object.values(entry.mutations).some(m => m.path !== mutation.path);
-				if (hasPaths) {
-					buf += `<hr /><strong>Path ${key.charAt(0)}${mutation.pathName ? `: ${mutation.pathName}` : ''}</strong>`;
-				} else {
-					buf += `<hr />`;
-				}
-				if (mutation.item) buf += `<br /><em>Required item: ${mutation.item}</em>`;
-			} else {
-				buf += `<br />`;
+		const lineBreaks = (text: string) => text.replace(/\n/g, '<br />');
+		const numerals = ['I', 'II', 'III'];
+		const stageKeys = ['stage1', 'stage2', 'stage3'] as const;
+		const paths = Object.entries(entry.mutations).sort(([, a], [, b]) => a.path - b.path);
+
+		let buf = `<div style="text-align: center; font-size: 13pt">` +
+			`<psicon pokemon="${toID(entry.pokemon)}" /> <strong>${entry.pokemon} Mutations</strong></div>`;
+
+		for (const [letter, path] of paths) {
+			let title = paths.length > 1 ? `Path ${letter}` : `Mutation Path`;
+			if (path.pathName) title += `: ${path.pathName}`;
+
+			buf += `<details open style="margin-top: 6px">`;
+			buf += `<summary style="border-bottom: 1px solid; padding: 2px 0"><strong>${title}</strong></summary>`;
+
+			for (const [n, stageKey] of stageKeys.entries()) {
+				const stage = path[stageKey];
+				if (!stage) continue;
+				buf += `<div style="border-left: 2px solid; padding: 2px 0 2px 8px; margin: 6px 0">`;
+				buf += `<strong>${numerals[n]}. ${stage.name}</strong><br />`;
+				buf += `<small><strong>TRIGGER</strong></small> ${stage.trigger || 'None listed'}<br />`;
+				buf += `<small><strong>EFFECT</strong></small> ${lineBreaks(stage.effect)}`;
+				buf += `</div>`;
 			}
-			buf += `<br /><strong>${key.charAt(1)}. ${mutation.name}</strong>`;
-			buf += `<br /><u>Trigger:</u> ${mutation.trigger ? mutation.trigger : 'None listed'}`;
-			buf += `<br /><u>Effect:</u> ${mutation.effect}`;
+			buf += `</details>`;
 		}
 		this.sendReplyBox(`<div style="max-height: 320px; overflow-y: auto">${buf}</div>`);
 	},

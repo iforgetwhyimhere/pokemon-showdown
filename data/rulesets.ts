@@ -95,7 +95,7 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 		desc: "The standard ruleset for all Smogon Pet Mods.",
 		ruleset: [
 			'Standard AG',
-			'Species Clause', 'Nickname Clause', 'OHKO Clause', 'NatDex Mod',
+			'Species Clause', 'Nickname Clause', 'OHKO Clause', 'NatDex Mod', 'Sleep Moves Clause',
 		],
 		unbanlist: ['Petmod'],
 	},

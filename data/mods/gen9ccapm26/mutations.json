@@ -2,1727 +2,1698 @@
 	"aerodactyl": {
 		"pokemon": "Aerodactyl",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Splintered Stones",
-				"trigger": "Upon using a Rock-type move",
-				"effect": "User transforms into Aerodactyl-Mega."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Combatant",
-				"trigger": "Upon using a Tough Claws boosted contact move",
-				"effect": "Gain Close Combat as a fifth move."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Full Melee",
-				"trigger": "Upon using Close Combat",
-				"effect": "All of user's moves become contact moves."
+				"stage1": {
+					"name": "Splintered Stones",
+					"trigger": "Upon using a Rock-type move",
+					"effect": "User transforms into Aerodactyl-Mega."
+				},
+				"stage2": {
+					"name": "Combatant",
+					"trigger": "Upon using a Tough Claws boosted contact move",
+					"effect": "Gain Close Combat as a fifth move."
+				},
+				"stage3": {
+					"name": "Full Melee",
+					"trigger": "Upon using Close Combat",
+					"effect": "All of user's moves become contact moves."
+				}
 			}
 		}
 	},
 	"aggron": {
 		"pokemon": "Aggron",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Indestructible",
-				"trigger": "Take 2 hits",
-				"effect": "SpD and Defense stats are raised by 1, and the mon becomes immune to status conditions."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Heavy Juggernaut",
-				"trigger": "Use Heavy Slam twice",
-				"effect": "Heavy Slam now calculates damage based on its own weight and ignores the target's weight; Aggron's weight is doubled."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Metallic Adaptability",
-				"trigger": "Raise the Defense modifier of Aggron by 6",
-				"effect": "All Steel-type moves now heal for 1/4 of damage, and Aggron Mega Evolves."
+				"stage1": {
+					"name": "Indestructible",
+					"trigger": "Take 2 hits",
+					"effect": "SpD and Defense stats are raised by 1, and the mon becomes immune to status conditions."
+				},
+				"stage2": {
+					"name": "Heavy Juggernaut",
+					"trigger": "Use Heavy Slam twice",
+					"effect": "Heavy Slam now calculates damage based on its own weight and ignores the target's weight; Aggron's weight is doubled."
+				},
+				"stage3": {
+					"name": "Metallic Adaptability",
+					"trigger": "Raise the Defense modifier of Aggron by 6",
+					"effect": "All Steel-type moves now heal for 1/4 of damage, and Aggron Mega Evolves."
+				}
 			}
 		}
 	},
 	"alcremie": {
 		"pokemon": "Alcremie",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Piece Of Cake",
-				"trigger": "Alcremie’s Leftovers triggers three times.",
-				"effect": "Alcremie uses Decorate on itself and gains Recover."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Cherry On Top",
-				"trigger": "Alcremie reaches +3 Sp. Def",
-				"effect": "Alcremie heals 50% of her max HP."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Icing On The Cake",
-				"trigger": "Alcremie heals a total of 100% of her max HP through draining moves.",
-				"effect": "Alcremie Dynamaxes into G-Max Alcremie"
+				"stage1": {
+					"name": "Piece Of Cake",
+					"trigger": "Alcremie’s Leftovers triggers three times.",
+					"effect": "Alcremie uses Decorate on itself and gains Recover."
+				},
+				"stage2": {
+					"name": "Cherry On Top",
+					"trigger": "Alcremie reaches +3 Sp. Def",
+					"effect": "Alcremie heals 50% of her max HP."
+				},
+				"stage3": {
+					"name": "Icing On The Cake",
+					"trigger": "Alcremie heals a total of 100% of her max HP through draining moves.",
+					"effect": "Alcremie Dynamaxes into G-Max Alcremie"
+				}
 			}
 		}
 	},
 	"appletun": {
 		"pokemon": "Appletun",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Gluttony",
-				"trigger": "Upon Eating 1 Berry",
-				"effect": "Recycle the berry you've most recently eaten. Gain Cheek Pouch, Sticky Hold, and Gluttony on top of your already existing ability. Heal 25% of your Max HP."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Hunger",
-				"trigger": "Upon Eating 2 Berries",
-				"effect": "Recycle the berry you've most recently eaten. Gain Ripen as an additional ability, Poison as an additional typing and Belch as an additional move."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Starvation",
-				"trigger": "Upon Eating 3 Berries",
-				"effect": "This mon uses Recycle and then Stuff Cheeks at the end of every turn. This mon is immune to the effects of Unnerve."
+				"stage1": {
+					"name": "Gluttony",
+					"trigger": "Upon Eating 1 Berry",
+					"effect": "Recycle the berry you've most recently eaten. Gain Cheek Pouch, Sticky Hold, and Gluttony on top of your already existing ability. Heal 25% of your Max HP."
+				},
+				"stage2": {
+					"name": "Hunger",
+					"trigger": "Upon Eating 2 Berries",
+					"effect": "Recycle the berry you've most recently eaten. Gain Ripen as an additional ability, Poison as an additional typing and Belch as an additional move."
+				},
+				"stage3": {
+					"name": "Starvation",
+					"trigger": "Upon Eating 3 Berries",
+					"effect": "This mon uses Recycle and then Stuff Cheeks at the end of every turn. This mon is immune to the effects of Unnerve."
+				}
 			}
 		}
 	},
 	"ariados": {
 		"pokemon": "Ariados",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Ambush",
-				"trigger": "Activates immediately",
-				"effect": "After switching in, the first status move Ariados uses in battle will have its Priority boosted by 3."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Home Turf Advantage",
-				"trigger": "If Sticky Web is set on the opponent's side at any point in time",
-				"effect": "Ariados gains an omni-boost. Ariados is also immune to Sticky Web."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Envenomate",
-				"trigger": "If Toxic Spikes and Sticky Web are on the opponent's side at any point in time.",
-				"effect": "Ariados gains +2 Speed, the Dark type, and all its moves have a 50% chance to badly poison and will always result in a Critical Hit. If this mutation is triggered at any point in time, Ariados's Poison Jab is permanently upgraded to Noxious Torque."
+				"stage1": {
+					"name": "Ambush",
+					"trigger": "Activates immediately",
+					"effect": "After switching in, the first status move Ariados uses in battle will have its Priority boosted by 3."
+				},
+				"stage2": {
+					"name": "Home Turf Advantage",
+					"trigger": "If Sticky Web is set on the opponent's side at any point in time",
+					"effect": "Ariados gains an omni-boost. Ariados is also immune to Sticky Web."
+				},
+				"stage3": {
+					"name": "Envenomate",
+					"trigger": "If Toxic Spikes and Sticky Web are on the opponent's side at any point in time.",
+					"effect": "Ariados gains +2 Speed, the Dark type, and all its moves have a 50% chance to badly poison and will always result in a Critical Hit. If this mutation is triggered at any point in time, Ariados's Poison Jab is permanently upgraded to Noxious Torque."
+				}
 			}
 		}
 	},
 	"banette": {
 		"pokemon": "Banette",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Puppeteer",
-				"trigger": "Upon Statusing an opponent",
-				"effect": "Transform into Banette Mega."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Marionette",
-				"trigger": "Upon landing a KO",
-				"effect": "Gain the Dark type as an additional type as well as the move Pursuit."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Silly Strings",
-				"trigger": "Upon Death",
-				"effect": "This Pokemon uses every Status Move it has before death EXCEPT for Destiny Bond."
+				"stage1": {
+					"name": "Puppeteer",
+					"trigger": "Upon Statusing an opponent",
+					"effect": "Transform into Banette Mega."
+				},
+				"stage2": {
+					"name": "Marionette",
+					"trigger": "Upon landing a KO",
+					"effect": "Gain the Dark type as an additional type as well as the move Pursuit."
+				},
+				"stage3": {
+					"name": "Silly Strings",
+					"trigger": "Upon Death",
+					"effect": "This Pokemon uses every Status Move it has before death EXCEPT for Destiny Bond."
+				}
 			}
 		}
 	},
 	"bisharp": {
 		"pokemon": "Bisharp",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Protect the Queen!",
-				"trigger": "Upon switching out",
-				"effect": "Bisharp will gain U-Turn as a 5th move."
-			},
-			"A2": {
-				"path": 1,
-				"name": "En Passant",
-				"trigger": "Upon scoring a KO (once per switch in)",
-				"effect": "Bisharp gains +1 Speed."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Checkmate",
-				"trigger": "If Bisharp is the only non-fainted Pokemon left in your party and it is switched in",
-				"effect": "It transforms into Kingambit, keeping its moveset, EVs, IVs and item, but its ability is changed to Supreme Overlord and it gains +2 Attack. Eviolite will still work as if it were NFE."
+				"stage1": {
+					"name": "Protect the Queen!",
+					"trigger": "Upon switching out",
+					"effect": "Bisharp will gain U-Turn as a 5th move."
+				},
+				"stage2": {
+					"name": "En Passant",
+					"trigger": "Upon scoring a KO (once per switch in)",
+					"effect": "Bisharp gains +1 Speed."
+				},
+				"stage3": {
+					"name": "Checkmate",
+					"trigger": "If Bisharp is the only non-fainted Pokemon left in your party and it is switched in",
+					"effect": "It transforms into Kingambit, keeping its moveset, EVs, IVs and item, but its ability is changed to Supreme Overlord and it gains +2 Attack. Eviolite will still work as if it were NFE."
+				}
 			}
 		}
 	},
 	"buzzwole": {
 		"pokemon": "Buzzwole",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "HUSS HUSS HUSS",
-				"trigger": "Upon raising Attack by 1 or more stages (activates multiple times)",
-				"effect": "Heal 1/8 max HP"
-			},
-			"A2": {
-				"path": 1,
-				"name": "NO PAIN NO GAIN",
-				"trigger": "Take direct damage three times in 1 switch-in",
-				"effect": "Raises Attack by 1 stage"
-			},
-			"A3": {
-				"path": 1,
-				"name": "BEASTLY",
-				"trigger": "Drop under 1/3 max HP (activates multiple times)",
-				"effect": "Raises Speed by 1 stage"
+				"stage1": {
+					"name": "HUSS HUSS HUSS",
+					"trigger": "Upon raising Attack by 1 or more stages (activates multiple times)",
+					"effect": "Heal 1/8 max HP"
+				},
+				"stage2": {
+					"name": "NO PAIN NO GAIN",
+					"trigger": "Take direct damage three times in 1 switch-in",
+					"effect": "Raises Attack by 1 stage"
+				},
+				"stage3": {
+					"name": "BEASTLY",
+					"trigger": "Drop under 1/3 max HP (activates multiple times)",
+					"effect": "Raises Speed by 1 stage"
+				}
 			}
 		}
 	},
 	"carbink": {
 		"pokemon": "Carbink",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Diamond Pressure",
-				"trigger": "Get hit by a super-effective move & survive",
-				"effect": "This Pokémon gains the Steel type and gains Levitate on top of its original ability."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Crystalline Glimmer",
-				"trigger": "Gain +3 stages of Defense",
-				"effect": "This Pokémon gains the move Moonlight as a fifth move."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Giga Tough",
-				"trigger": "Gain +6 stages of Defense",
-				"effect": "This Pokémon transforms into a Diancie and heals to max HP (retains any previous mutations)."
+				"stage1": {
+					"name": "Diamond Pressure",
+					"trigger": "Get hit by a super-effective move & survive",
+					"effect": "This Pokémon gains the Steel type and gains Levitate on top of its original ability."
+				},
+				"stage2": {
+					"name": "Crystalline Glimmer",
+					"trigger": "Gain +3 stages of Defense",
+					"effect": "This Pokémon gains the move Moonlight as a fifth move."
+				},
+				"stage3": {
+					"name": "Giga Tough",
+					"trigger": "Gain +6 stages of Defense",
+					"effect": "This Pokémon transforms into a Diancie and heals to max HP (retains any previous mutations)."
+				}
 			}
 		}
 	},
 	"carnivine": {
 		"pokemon": "Carnivine",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Iron Jaws",
-				"trigger": "Carnivine uses a biting move",
-				"effect": "Carnivine gains the Steel type, and its biting moves become Steel-type and also recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Bear Trap",
-				"trigger": "Use a Steel-type move.",
-				"effect": "All Steel-type moves inflict Snap Trap’s effect, along with Leech Seed."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Fireproof",
-				"trigger": "Knock out an opponent with Snap Trap’s effect or Leech Seed.",
-				"effect": "Carnivine permanently gains Well-Baked Body."
+				"stage1": {
+					"name": "Iron Jaws",
+					"trigger": "Carnivine uses a biting move",
+					"effect": "Carnivine gains the Steel type, and its biting moves become Steel-type and also recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
+				},
+				"stage2": {
+					"name": "Bear Trap",
+					"trigger": "Use a Steel-type move.",
+					"effect": "All Steel-type moves inflict Snap Trap’s effect, along with Leech Seed."
+				},
+				"stage3": {
+					"name": "Fireproof",
+					"trigger": "Knock out an opponent with Snap Trap’s effect or Leech Seed.",
+					"effect": "Carnivine permanently gains Well-Baked Body."
+				}
 			}
 		}
 	},
 	"castform": {
 		"pokemon": "Castform",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Weather Warrior",
-				"trigger": "Upon changing forme",
-				"effect": "Gain +1 Atk/SpA/Spe; Snowy forme: Gain an additional +1 Def."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Severe Weather",
-				"trigger": "Upon using Weather Ball",
-				"effect": "Gain a type corresponding to Weather Ball type; additional type is removed when changing forme. (Fire +Grass, Ice +Electric, Water +Flying, Normal +Ghost)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Relent",
-				"trigger": "Upon fainting",
-				"effect": "If possible, uses a random weather-setting move in its current moveset."
+				"stage1": {
+					"name": "Weather Warrior",
+					"trigger": "Upon changing forme",
+					"effect": "Gain +1 Atk/SpA/Spe; Snowy forme: Gain an additional +1 Def."
+				},
+				"stage2": {
+					"name": "Severe Weather",
+					"trigger": "Upon using Weather Ball",
+					"effect": "Gain a type corresponding to Weather Ball type; additional type is removed when changing forme. (Fire +Grass, Ice +Electric, Water +Flying, Normal +Ghost)"
+				},
+				"stage3": {
+					"name": "Relent",
+					"trigger": "Upon fainting",
+					"effect": "If possible, uses a random weather-setting move in its current moveset."
+				}
 			}
 		}
 	},
 	"cinderace": {
 		"pokemon": "Cinderace",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Goalie",
-				"trigger": "Remove hazards via Court Change 2 times.",
-				"effect": "The user uses Court Change on switch-in."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Burn It Like Beckham",
-				"trigger": "Burn 2 Pokemon",
-				"effect": "Pyro Ball gains a 50% chance to burn."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Star Player",
-				"trigger": "Become every possible type with Libero",
-				"effect": "The user changes type with every move (like pre-nerf Libero)"
+				"stage1": {
+					"name": "Goalie",
+					"trigger": "Remove hazards via Court Change 2 times.",
+					"effect": "The user uses Court Change on switch-in."
+				},
+				"stage2": {
+					"name": "Burn It Like Beckham",
+					"trigger": "Burn 2 Pokemon",
+					"effect": "Pyro Ball gains a 50% chance to burn."
+				},
+				"stage3": {
+					"name": "Star Player",
+					"trigger": "Become every possible type with Libero",
+					"effect": "The user changes type with every move (like pre-nerf Libero)"
+				}
 			}
 		}
 	},
 	"clodsire": {
 		"pokemon": "Clodsire",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "clod",
-				"trigger": "Heal any amount of HP (can be activated multiple times)",
-				"effect": "Becomes a Quagsire. If already a Quagsire: +1 Defense."
-			},
-			"A2": {
-				"path": 1,
-				"name": "clodsire",
-				"trigger": "Take any amount of direct damage (can be activated multiple times)",
-				"effect": "Becomes a Clodsire. If already a Clodsire: +1 Defense."
-			},
-			"A3": {
-				"path": 1,
-				"name": "clodclodsiresire",
-				"trigger": "Take damage from entry hazards of any kind, or have Speed lowered by Sticky Web.",
-				"effect": "Any hazards on your side of the field go onto the opponent's side (hazards from their side don't go onto yours)."
+				"stage1": {
+					"name": "clod",
+					"trigger": "Heal any amount of HP (can be activated multiple times)",
+					"effect": "Becomes a Quagsire. If already a Quagsire: +1 Defense."
+				},
+				"stage2": {
+					"name": "clodsire",
+					"trigger": "Take any amount of direct damage (can be activated multiple times)",
+					"effect": "Becomes a Clodsire. If already a Clodsire: +1 Defense."
+				},
+				"stage3": {
+					"name": "clodclodsiresire",
+					"trigger": "Take damage from entry hazards of any kind, or have Speed lowered by Sticky Web.",
+					"effect": "Any hazards on your side of the field go onto the opponent's side (hazards from their side don't go onto yours)."
+				}
 			}
 		}
 	},
 	"coalossal": {
 		"pokemon": "Coalossal",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Locomotion",
-				"name": "Steam Powered",
-				"trigger": "Coalossal is hit by a Special move",
-				"effect": "Coalossal gains the ability Speed Boost on top of its normal abilities, and has its Defense and Special Defense boosted by 1 stage."
+				"stage1": {
+					"name": "Steam Powered",
+					"trigger": "Coalossal is hit by a Special move",
+					"effect": "Coalossal gains the ability Speed Boost on top of its normal abilities, and has its Defense and Special Defense boosted by 1 stage."
+				},
+				"stage2": {
+					"name": "Afterburn",
+					"trigger": "Coalossal uses 3 Fire type moves over the course of the battle",
+					"effect": "Coalossal uses Tar Shot at the end of every turn."
+				},
+				"stage3": {
+					"name": "Crazy Train",
+					"trigger": "Coalossal is at least 1000 stats worth of Speed faster than its target, accounting for stat changes",
+					"effect": "Coalossal's attacks cannot miss, set Harsh Sunlight, and do not lower its stats if they normally would."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Locomotion",
-				"name": "Afterburn",
-				"trigger": "Coalossal uses 3 Fire type moves over the course of the battle",
-				"effect": "Coalossal uses Tar Shot at the end of every turn."
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Locomotion",
-				"name": "Crazy Train",
-				"trigger": "Coalossal is at least 1000 stats worth of Speed faster than its target, accounting for stat changes",
-				"effect": "Coalossal's attacks cannot miss, set Harsh Sunlight, and do not lower its stats if they normally would."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Rocky Conductor",
-				"name": "Safe Entry",
-				"trigger": "Coalossal uses a move that sets a hazard or removes a hazard",
-				"effect": "Coalossal now consumes hazards on entry before taking damage, consuming them to heal 12.5% of its HP per hazard"
+				"stage1": {
+					"name": "Safe Entry",
+					"trigger": "Coalossal uses a move that sets a hazard or removes a hazard",
+					"effect": "Coalossal now consumes hazards on entry before taking damage, consuming them to heal 12.5% of its HP per hazard"
+				},
+				"stage2": {
+					"name": "Steady Travelling",
+					"trigger": "Coalossal stays on the field for 4 turns without switching out",
+					"effect": "Coalossal gains Regenerator as a secondary ability"
+				},
+				"stage3": {
+					"name": "Clean Arrival",
+					"trigger": "Coalossal restores 120% HP worth of Healing after activating Mutation 2.",
+					"effect": "Coalossal receives 1/2 damage from supereffective attacks, and gains 5th move U-Turn."
+				}
 			},
-			"B2": {
-				"path": 2,
-				"pathName": "Rocky Conductor",
-				"name": "Steady Travelling",
-				"trigger": "Coalossal stays on the field for 4 turns without switching out",
-				"effect": "Coalossal gains Regenerator as a secondary ability"
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Rocky Conductor",
-				"name": "Clean Arrival",
-				"trigger": "Coalossal restores 120% HP worth of Healing after activating Mutation 2.",
-				"effect": "Coalossal receives 1/2 damage from supereffective attacks, and gains 5th move U-Turn."
-			},
-			"C1": {
+			"C": {
 				"path": 3,
 				"pathName": "Global Warming",
-				"name": "Industrial Engine",
-				"trigger": "Targeted by a Fire or Water-Type move",
-				"effect": "This Pokemon's Speed is raised by 6 stages, and the move is absorbed. Coalossal gains the Water type and learns Hydro Steam as a 5th move"
-			},
-			"C2": {
-				"path": 3,
-				"pathName": "Global Warming",
-				"name": "Fossil Fuels",
-				"trigger": "Eliminate a foe with a Fire or Water type move",
-				"effect": "Coalossal gains Drought as an additional ability"
-			},
-			"C3": {
-				"path": 3,
-				"pathName": "Global Warming",
-				"name": "Carbon Emissions",
-				"trigger": "Coalossal is hit by a Super Effective move",
-				"effect": "Instead of taking traditional damage from the move, Coalossal loses a flat 30% of its health, and uses Smokescreen on itself and all active foes"
+				"stage1": {
+					"name": "Industrial Engine",
+					"trigger": "Targeted by a Fire or Water-Type move",
+					"effect": "This Pokemon's Speed is raised by 6 stages, and the move is absorbed. Coalossal gains the Water type and learns Hydro Steam as a 5th move"
+				},
+				"stage2": {
+					"name": "Fossil Fuels",
+					"trigger": "Eliminate a foe with a Fire or Water type move",
+					"effect": "Coalossal gains Drought as an additional ability"
+				},
+				"stage3": {
+					"name": "Carbon Emissions",
+					"trigger": "Coalossal is hit by a Super Effective move",
+					"effect": "Instead of taking traditional damage from the move, Coalossal loses a flat 30% of its health, and uses Smokescreen on itself and all active foes"
+				}
 			}
 		}
 	},
 	"cofagrigus": {
 		"pokemon": "Cofagrigus",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Pharaoh's Curse",
-				"name": "Ancient Spell",
-				"trigger": "Cofagrigus uses Curse",
-				"effect": "Cofagrigus heals to 100% HP, and Curse damages half of what it normally would to Cofagrigus."
+				"stage1": {
+					"name": "Ancient Spell",
+					"trigger": "Cofagrigus uses Curse",
+					"effect": "Cofagrigus heals to 100% HP, and Curse damages half of what it normally would to Cofagrigus."
+				},
+				"stage2": {
+					"name": "Heiroglyphical",
+					"trigger": "Mummy is transferred to 5 different foes or allies, even if Cofagrigus is not on the field",
+					"effect": "If Curse is used on a foe with Mummy, it prevents them from healing, and Cofagrigus does not take any damage"
+				},
+				"stage3": {
+					"name": "Curse of Ra",
+					"trigger": "Curse deals a total of 300% HP across the match",
+					"effect": "Foes afflicted with Curse are trapped and cannot switch, unless they are a Ghost type or holding the Shed Shell"
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Pharaoh's Curse",
-				"name": "Heiroglyphical",
-				"trigger": "Mummy is transferred to 5 different foes or allies, even if Cofagrigus is not on the field",
-				"effect": "If Curse is used on a foe with Mummy, it prevents them from healing, and Cofagrigus does not take any damage"
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Pharaoh's Curse",
-				"name": "Curse of Ra",
-				"trigger": "Curse deals a total of 300% HP across the match",
-				"effect": "Foes afflicted with Curse are trapped and cannot switch, unless they are a Ghost type or holding the Shed Shell"
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Heart of Stone",
-				"name": "Cavern Dweller",
-				"trigger": "Cofagrigus is targeted by a Grass, Ice or Water move",
-				"effect": "Cofagrigus absorbs the move, healing for 25% of its HP, and transforms into Runerigus. Runerigus gains a resistance to Grass, Ice or Water moves. The first move in Cofagrigus' moveslots is replaced with Stealth Rock. The second move in Cofagrigus' moveslots is replaced with Earthquake. The third move in Cofagrigus' moveslots is replaced with Poltergeist."
+				"stage1": {
+					"name": "Cavern Dweller",
+					"trigger": "Cofagrigus is targeted by a Grass, Ice or Water move",
+					"effect": "Cofagrigus absorbs the move, healing for 25% of its HP, and transforms into Runerigus. Runerigus gains a resistance to Grass, Ice or Water moves. The first move in Cofagrigus' moveslots is replaced with Stealth Rock. The second move in Cofagrigus' moveslots is replaced with Earthquake. The third move in Cofagrigus' moveslots is replaced with Poltergeist."
+				},
+				"stage2": {
+					"name": "Historian",
+					"trigger": "Runerigus is damaged",
+					"effect": "Runerigus sets 3 layers of Spikes on the opposing side."
+				},
+				"stage3": {
+					"name": "Prehistoric Peril",
+					"trigger": "Runerigus stays on the field for 5 turns without being forced out",
+					"effect": "At the end of every turn that Runerigus is active, Perish Song is used."
+				}
 			},
-			"B2": {
-				"path": 2,
-				"pathName": "Heart of Stone",
-				"name": "Historian",
-				"trigger": "Runerigus is damaged",
-				"effect": "Runerigus sets 3 layers of Spikes on the opposing side."
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Heart of Stone",
-				"name": "Prehistoric Peril",
-				"trigger": "Runerigus stays on the field for 5 turns without being forced out",
-				"effect": "At the end of every turn that Runerigus is active, Perish Song is used."
-			},
-			"C1": {
+			"C": {
 				"path": 3,
 				"pathName": "Alien Gambit",
-				"name": "Invaders!",
-				"trigger": "Cofagrigus eliminates a foe with a Special attack",
-				"effect": "Cofagrigus gains the Psychic type, additional ability Beast Boost, learns the move Psychic, +1 Special Attack, and Trick Room activates"
-			},
-			"C2": {
-				"path": 3,
-				"pathName": "Alien Gambit",
-				"name": "Extraterrestrial Execution",
-				"trigger": "Trick Room expires while Cofagrigus is on the field",
-				"effect": "Cofagrigus restores to full HP and uses Future Sight, even if it does not know the move"
-			},
-			"C3": {
-				"path": 3,
-				"pathName": "Alien Gambit",
-				"name": "Conspiracy Clash",
-				"trigger": "Future Sight attacks a foe while Cofagrigus remains on the field",
-				"effect": "Cofagrigus' moves always Confuse their targets, and moves targeting Confused foes have a higher chance to land a Critical Hit"
+				"stage1": {
+					"name": "Invaders!",
+					"trigger": "Cofagrigus eliminates a foe with a Special attack",
+					"effect": "Cofagrigus gains the Psychic type, additional ability Beast Boost, learns the move Psychic, +1 Special Attack, and Trick Room activates"
+				},
+				"stage2": {
+					"name": "Extraterrestrial Execution",
+					"trigger": "Trick Room expires while Cofagrigus is on the field",
+					"effect": "Cofagrigus restores to full HP and uses Future Sight, even if it does not know the move"
+				},
+				"stage3": {
+					"name": "Conspiracy Clash",
+					"trigger": "Future Sight attacks a foe while Cofagrigus remains on the field",
+					"effect": "Cofagrigus' moves always Confuse their targets, and moves targeting Confused foes have a higher chance to land a Critical Hit"
+				}
 			}
 		}
 	},
 	"copperajah": {
 		"pokemon": "Copperajah",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Use Steel Type Moves 3 Times in a row",
-				"effect": "Sets up Sharp Steel on the opponent's side"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Weighted Copper",
-				"trigger": "Use Heavy Slam or Heat Crash 4 times without switching out",
-				"effect": "Weight gets doubled and Heavy Slam cannot be Imprisoned."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Defensive Trunk",
-				"trigger": "Use Body Press 3 Times",
-				"effect": "Defense gets doubled."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Use Steel Type Moves 3 Times in a row",
+					"effect": "Sets up Sharp Steel on the opponent's side"
+				},
+				"stage2": {
+					"name": "Weighted Copper",
+					"trigger": "Use Heavy Slam or Heat Crash 4 times without switching out",
+					"effect": "Weight gets doubled and Heavy Slam cannot be Imprisoned."
+				},
+				"stage3": {
+					"name": "Defensive Trunk",
+					"trigger": "Use Body Press 3 Times",
+					"effect": "Defense gets doubled."
+				}
 			}
 		}
 	},
 	"corviknight": {
 		"pokemon": "Corviknight",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Through the Fire",
-				"trigger": "Survive a Fire-type move.",
-				"effect": "The user gains Heatproof permanently."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Fight the Knight",
-				"trigger": "Deal 50% damage with Brave Bird.",
-				"effect": "Brave Bird becomes a 120 BP G-Max Wind Rage (without recoil)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Knight of the Wind",
-				"trigger": "Heal over 150% of damage throughout the match",
-				"effect": "Flying- and Steel-type moves are powered by 1.5x."
+				"stage1": {
+					"name": "Through the Fire",
+					"trigger": "Survive a Fire-type move.",
+					"effect": "The user gains Heatproof permanently."
+				},
+				"stage2": {
+					"name": "Fight the Knight",
+					"trigger": "Deal 50% damage with Brave Bird.",
+					"effect": "Brave Bird becomes a 120 BP G-Max Wind Rage (without recoil)"
+				},
+				"stage3": {
+					"name": "Knight of the Wind",
+					"trigger": "Heal over 150% of damage throughout the match",
+					"effect": "Flying- and Steel-type moves are powered by 1.5x."
+				}
 			}
 		}
 	},
 	"cramorant": {
 		"pokemon": "Cramorant",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Eating With Your Eyes",
-				"trigger": "Upon turning into Cramorant-Gorging",
-				"effect": "Cramorant transforms into Cramorant-Struggling. Cramorant loses the Flying type when in this form. Upon taking damage, the opponent is paralyzed, takes 25% damage, and loses the Electric type if they have it. Cramorant heals 50% upon removing the Raichu in their mouth. Excess Raichu fur gives Cramorant Lightning Rod as an additional ability."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Crammed Command",
-				"trigger": "After using Surf/Dive after having previously transformed into Cramorant-Struggling",
-				"effect": "Cramorant transforms into Cramorant-Commanded-Stretchy, Curly, or Droopy randomly. Tatsugiri redirect Water type moves, giving +1 SpA and dealing no damage. All moves regain all PP. Gains Order Up as an additional move (Stretchy: +1 Spe, Curly: +1 Atk/SpA, Droopy: +1 Def/SpD)."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Fool Me Once",
-				"trigger": "After dropping below 25% and having previously transformed into a Cramorant Commanded Variant",
-				"effect": "Transform into Cramorant-Eaten. The user gains Unaware on top of its already existing ability and now fires Tatsugiri upon taking damage, making Cramorant use Dragon Breath after every hit of damage."
+				"stage1": {
+					"name": "Eating With Your Eyes",
+					"trigger": "Upon turning into Cramorant-Gorging",
+					"effect": "Cramorant transforms into Cramorant-Struggling. Cramorant loses the Flying type when in this form. Upon taking damage, the opponent is paralyzed, takes 25% damage, and loses the Electric type if they have it. Cramorant heals 50% upon removing the Raichu in their mouth. Excess Raichu fur gives Cramorant Lightning Rod as an additional ability."
+				},
+				"stage2": {
+					"name": "Crammed Command",
+					"trigger": "After using Surf/Dive after having previously transformed into Cramorant-Struggling",
+					"effect": "Cramorant transforms into Cramorant-Commanded-Stretchy, Curly, or Droopy randomly. Tatsugiri redirect Water type moves, giving +1 SpA and dealing no damage. All moves regain all PP. Gains Order Up as an additional move (Stretchy: +1 Spe, Curly: +1 Atk/SpA, Droopy: +1 Def/SpD)."
+				},
+				"stage3": {
+					"name": "Fool Me Once",
+					"trigger": "After dropping below 25% and having previously transformed into a Cramorant Commanded Variant",
+					"effect": "Transform into Cramorant-Eaten. The user gains Unaware on top of its already existing ability and now fires Tatsugiri upon taking damage, making Cramorant use Dragon Breath after every hit of damage."
+				}
 			}
 		}
 	},
 	"darkrai": {
 		"pokemon": "Darkrai",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "The Roaring",
-				"trigger": "Activates immediately, start with 3 counters",
-				"effect": "Every time Darkrai successfully attacks an opponent, gain a counter (once per turn). Every time the opponent successfully attacks Darkrai, lose 2 counters (once per turn, no multihits). At 7 counters, Darkrai Mega Evolves and gains the ability Dark Aura if it doesn't already have it, then disable this Mutation and permanently boost all of Darkrai's stats by 2x. At 0 counters, disable this Mutation."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Nightmare King",
-				"trigger": "Triggered after Darkrai uses Dark Pulse",
-				"effect": "All of Darkrai's moves now have a 25% chance to inflict the Drowsy condition"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Constricting Darkness",
-				"trigger": "Triggers after Darkrai KOs an opponent with a Dark type move",
-				"effect": "Darkrai then permanently gains the ability Dark Aura."
+				"stage1": {
+					"name": "The Roaring",
+					"trigger": "Activates immediately, start with 3 counters",
+					"effect": "Every time Darkrai successfully attacks an opponent, gain a counter (once per turn). Every time the opponent successfully attacks Darkrai, lose 2 counters (once per turn, no multihits). At 7 counters, Darkrai Mega Evolves and gains the ability Dark Aura if it doesn't already have it, then disable this Mutation and permanently boost all of Darkrai's stats by 2x. At 0 counters, disable this Mutation."
+				},
+				"stage2": {
+					"name": "Nightmare King",
+					"trigger": "Triggered after Darkrai uses Dark Pulse",
+					"effect": "All of Darkrai's moves now have a 25% chance to inflict the Drowsy condition"
+				},
+				"stage3": {
+					"name": "Constricting Darkness",
+					"trigger": "Triggers after Darkrai KOs an opponent with a Dark type move",
+					"effect": "Darkrai then permanently gains the ability Dark Aura."
+				}
 			}
 		}
 	},
 	"darmanitan": {
 		"pokemon": "Darmanitan",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"pathName": "Path A",
-				"name": "Stoopzerk",
-				"trigger": "Upon scoring a KO",
-				"effect": "Darmanitan gains Frustration as a 5th move and Scrappy as an extra ability."
+				"stage1": {
+					"name": "Stoopzerk",
+					"trigger": "Upon scoring a KO",
+					"effect": "Darmanitan gains Frustration as a 5th move and Scrappy as an extra ability."
+				},
+				"stage2": {
+					"name": "Bound By Ice",
+					"trigger": "Upon scoring a KO with Frustration",
+					"effect": "Darmanitan's \"Scrappy\" is replaced with \"Refrigerate.\" Ice-type moves have their BP boosted by 1.2x."
+				},
+				"stage3": {
+					"name": "EVEN ANGRIER!!!",
+					"trigger": "Upon scoring a KO using a Refrigerate-boosted attack",
+					"effect": "Darmanitan becomes Darmanitan-Galar-Zen for the rest of the battle. Any hazard damage this Pokemon takes is reduced by 50%."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Path A",
-				"name": "Bound By Ice",
-				"trigger": "Upon scoring a KO with Frustration",
-				"effect": "Darmanitan's \"Scrappy\" is replaced with \"Refrigerate.\" Ice-type moves have their BP boosted by 1.2x."
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Path A",
-				"name": "EVEN ANGRIER!!!",
-				"trigger": "Upon scoring a KO using a Refrigerate-boosted attack",
-				"effect": "Darmanitan becomes Darmanitan-Galar-Zen for the rest of the battle. Any hazard damage this Pokemon takes is reduced by 50%."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
-				"pathName": "Path B",
-				"name": "Zen Form",
-				"trigger": "Upon entering battle for the first time",
-				"effect": "Darmanitan becomes Darmanitan-Zen for the rest of the battle and gains Trick Room as a 5th move."
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Path B",
-				"name": "Sacred Light",
-				"trigger": "Upon scoring a KO in Trick Room",
-				"effect": "Darmanitan-Zen gains Levitate as an extra ability. If Darmanitan-Zen moves first in battle, the power of its moves is boosted by 1.3x."
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Path B",
-				"name": "Enlightenment",
-				"trigger": "After moving first in Trick Room 3 times",
-				"effect": "Darmanitan-Zen gains an omniboost and becomes Fire/Fairy type. The user's Psychic- and Normal-type moves are converted into Fairy-type moves and have their power boosted by 1.3x."
+				"stage1": {
+					"name": "Zen Form",
+					"trigger": "Upon entering battle for the first time",
+					"effect": "Darmanitan becomes Darmanitan-Zen for the rest of the battle and gains Trick Room as a 5th move."
+				},
+				"stage2": {
+					"name": "Sacred Light",
+					"trigger": "Upon scoring a KO in Trick Room",
+					"effect": "Darmanitan-Zen gains Levitate as an extra ability. If Darmanitan-Zen moves first in battle, the power of its moves is boosted by 1.3x."
+				},
+				"stage3": {
+					"name": "Enlightenment",
+					"trigger": "After moving first in Trick Room 3 times",
+					"effect": "Darmanitan-Zen gains an omniboost and becomes Fire/Fairy type. The user's Psychic- and Normal-type moves are converted into Fairy-type moves and have their power boosted by 1.3x."
+				}
 			}
 		}
 	},
 	"deoxys": {
 		"pokemon": "Deoxys",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Perfect Cells: 1",
-				"trigger": "When using Psycho Boost or Superpower",
-				"effect": "Changes to Attack Form at the start of the turn. (Resets to Deoxys-base on switch out)"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Perfect Cells: 2",
-				"trigger": "When using Recover",
-				"effect": "Changes to Defense Form at the start of the turn. (Resets to Deoxys-base on switch out)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Perfect Cells: 3",
-				"trigger": "When using Teleport",
-				"effect": "Changes to Speed Form at the start of the turn. Ignores the negative priority on said move. (Resets to Deoxys-base on switch out)"
+				"stage1": {
+					"name": "Perfect Cells: 1",
+					"trigger": "When using Psycho Boost or Superpower",
+					"effect": "Changes to Attack Form at the start of the turn. (Resets to Deoxys-base on switch out)"
+				},
+				"stage2": {
+					"name": "Perfect Cells: 2",
+					"trigger": "When using Recover",
+					"effect": "Changes to Defense Form at the start of the turn. (Resets to Deoxys-base on switch out)"
+				},
+				"stage3": {
+					"name": "Perfect Cells: 3",
+					"trigger": "When using Teleport",
+					"effect": "Changes to Speed Form at the start of the turn. Ignores the negative priority on said move. (Resets to Deoxys-base on switch out)"
+				}
 			}
 		}
 	},
 	"ditto": {
 		"pokemon": "Ditto",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Ditto transforms into an opponent.",
-				"effect": "Ditto permanently learns the opponent's most recently used move (as if it used Sketch), persisting across transformations."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Ditto transforms into the same opponent for a second time.",
-				"effect": "Ditto permanently gains the opponent's ability as an additional ability, persisting across transformations."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "Ditto transforms into the same opponent for a third time.",
-				"effect": "Ditto's entire team gains access to the opponent's most recently used move (as if they all used Sketch), permanently."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Ditto transforms into an opponent.",
+					"effect": "Ditto permanently learns the opponent's most recently used move (as if it used Sketch), persisting across transformations."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Ditto transforms into the same opponent for a second time.",
+					"effect": "Ditto permanently gains the opponent's ability as an additional ability, persisting across transformations."
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "Ditto transforms into the same opponent for a third time.",
+					"effect": "Ditto's entire team gains access to the opponent's most recently used move (as if they all used Sketch), permanently."
+				}
 			}
 		}
 	},
 	"falinks": {
 		"pokemon": "Falinks",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Gladiators",
-				"trigger": "Upon successfully using a Steel-type move",
-				"effect": "Falinks becomes Fighting/Steel and gains +1 Defense."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Follow the Leader",
-				"trigger": "Upon successfully using No Retreat after a Steel-type move",
-				"effect": "Falinks gains +1 Attack and will be freed from being unable to switch."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Unite!",
-				"trigger": "Upon scoring a KO with Upper Hand after the use of No Retreat",
-				"effect": "Falinks becomes Falinks-Mega for the rest of the battle, keeping all other mutations; in addition, Falinks-Mega changes its ability to Sharpness and gains Sacred Sword as a 5th move."
+				"stage1": {
+					"name": "Gladiators",
+					"trigger": "Upon successfully using a Steel-type move",
+					"effect": "Falinks becomes Fighting/Steel and gains +1 Defense."
+				},
+				"stage2": {
+					"name": "Follow the Leader",
+					"trigger": "Upon successfully using No Retreat after a Steel-type move",
+					"effect": "Falinks gains +1 Attack and will be freed from being unable to switch."
+				},
+				"stage3": {
+					"name": "Unite!",
+					"trigger": "Upon scoring a KO with Upper Hand after the use of No Retreat",
+					"effect": "Falinks becomes Falinks-Mega for the rest of the battle, keeping all other mutations; in addition, Falinks-Mega changes its ability to Sharpness and gains Sacred Sword as a 5th move."
+				}
 			}
 		}
 	},
 	"florges": {
 		"pokemon": "Florges",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Upon reaching 75% HP",
-				"effect": "Florges's ability is replaced with Mold Breaker and it gains Protect as a 5th move."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Upon being sent out for the first time",
-				"effect": "Any field effect is removed (like Teraform Zero, but also removes Rooms)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "Upon being knocked out",
-				"effect": "The Pokémon that replaces Florges has its status cured."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Upon reaching 75% HP",
+					"effect": "Florges's ability is replaced with Mold Breaker and it gains Protect as a 5th move."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Upon being sent out for the first time",
+					"effect": "Any field effect is removed (like Teraform Zero, but also removes Rooms)"
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "Upon being knocked out",
+					"effect": "The Pokémon that replaces Florges has its status cured."
+				}
 			}
 		}
 	},
 	"flygon": {
 		"pokemon": "Flygon",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "When on the field during weather or terrain",
-				"effect": "Gains the Compound Eyes ability on top of Levitate and Weather Ball as a fifth move."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "At the start of first attacking turn under weather or terrain",
-				"effect": "Flygon will use a priority trapping move based on the condition (Fire Spin - Sunny Day, Thunder Cage - Electric Terrain, Sand Tomb - Sandstorm, Whirlpool - Rain, Infestation - Psychic Terrain, default Sand Tomb for all other conditions)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "When about to be fainted by a transformed pokemon",
-				"effect": "Flygon regenerates to 70% HP, gets an omniboost, and gains the Bug typing along with 2 new moves chosen from a movepool (Boomburst, Heal Order, Defend Order, Draco Meteor, Clanging Scales)."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "When on the field during weather or terrain",
+					"effect": "Gains the Compound Eyes ability on top of Levitate and Weather Ball as a fifth move."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "At the start of first attacking turn under weather or terrain",
+					"effect": "Flygon will use a priority trapping move based on the condition (Fire Spin - Sunny Day, Thunder Cage - Electric Terrain, Sand Tomb - Sandstorm, Whirlpool - Rain, Infestation - Psychic Terrain, default Sand Tomb for all other conditions)"
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "When about to be fainted by a transformed pokemon",
+					"effect": "Flygon regenerates to 70% HP, gets an omniboost, and gains the Bug typing along with 2 new moves chosen from a movepool (Boomburst, Heal Order, Defend Order, Draco Meteor, Clanging Scales)."
+				}
 			}
 		}
 	},
 	"garbodor": {
 		"pokemon": "Garbodor",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Redo Reverse Revenge",
-				"trigger": "Upon Entering The Field",
-				"effect": "Garbodor gains the Ground type and the ability Earth Eater to replace its existing ability. The user will deal 1.75x damage against poisoned foes."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Consume Corrode Contain",
-				"trigger": "After an opponent has been poisoned",
-				"effect": "Garbodor gains the ability Corrosion in addition to any pre-existing abilities. Garbodor's Normal-type moves become Poison-type with 1.3x more power. Black Sludge heals 1/8th at the end of every turn. Toxic is replaced with Mortal Spin."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Deliver Destroy Dismember",
-				"trigger": "Upon healing a total of 100% of their HP across the whole battle",
-				"effect": "Gain Recover as an additional move. The user gains Toxic Debris in addition to any pre-existing abilities. Every time Toxic Spikes are set, Garbodor sets 1 layer of Spikes."
+				"stage1": {
+					"name": "Redo Reverse Revenge",
+					"trigger": "Upon Entering The Field",
+					"effect": "Garbodor gains the Ground type and the ability Earth Eater to replace its existing ability. The user will deal 1.75x damage against poisoned foes."
+				},
+				"stage2": {
+					"name": "Consume Corrode Contain",
+					"trigger": "After an opponent has been poisoned",
+					"effect": "Garbodor gains the ability Corrosion in addition to any pre-existing abilities. Garbodor's Normal-type moves become Poison-type with 1.3x more power. Black Sludge heals 1/8th at the end of every turn. Toxic is replaced with Mortal Spin."
+				},
+				"stage3": {
+					"name": "Deliver Destroy Dismember",
+					"trigger": "Upon healing a total of 100% of their HP across the whole battle",
+					"effect": "Gain Recover as an additional move. The user gains Toxic Debris in addition to any pre-existing abilities. Every time Toxic Spikes are set, Garbodor sets 1 layer of Spikes."
+				}
 			}
 		}
 	},
 	"glimmora": {
 		"pokemon": "Glimmora",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Elevation",
-				"trigger": "Glimmora’s Toxic Debris activates once",
-				"effect": "Glimmora gains the Magnet Rise effect"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Lethal Injection",
-				"trigger": "Glimmora’s Toxic Debris activates twice",
-				"effect": "Transform into Glimmora-Mega, and its Poison-type moves deal x1.3 damage."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Toxic Termination",
-				"trigger": "Mega Glimmora takes a KO",
-				"effect": "Mega Glimmora uses Mortal Spin upon fainting"
+				"stage1": {
+					"name": "Elevation",
+					"trigger": "Glimmora’s Toxic Debris activates once",
+					"effect": "Glimmora gains the Magnet Rise effect"
+				},
+				"stage2": {
+					"name": "Lethal Injection",
+					"trigger": "Glimmora’s Toxic Debris activates twice",
+					"effect": "Transform into Glimmora-Mega, and its Poison-type moves deal x1.3 damage."
+				},
+				"stage3": {
+					"name": "Toxic Termination",
+					"trigger": "Mega Glimmora takes a KO",
+					"effect": "Mega Glimmora uses Mortal Spin upon fainting"
+				}
 			}
 		}
 	},
 	"goodra": {
 		"pokemon": "Goodra",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Embrace the Sludge",
-				"name": "Extra Gooey",
-				"trigger": "Upon using Acid Armor",
-				"effect": "Ability replaced with Poison Heal; +Poison typing."
+				"stage1": {
+					"name": "Extra Gooey",
+					"trigger": "Upon using Acid Armor",
+					"effect": "Ability replaced with Poison Heal; +Poison typing."
+				},
+				"stage2": {
+					"name": "Acute Toxicity",
+					"trigger": "Upon poison damage reaching over 100% HP",
+					"effect": "All of the user's moves gain a 30% chance to Badly Poison."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Embrace the Sludge",
-				"name": "Acute Toxicity",
-				"trigger": "Upon poison damage reaching over 100% HP",
-				"effect": "All of the user's moves gain a 30% chance to Badly Poison."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Hydro Affinity",
-				"name": "Rainfall",
-				"trigger": "Upon using a Water-type status move",
-				"effect": "Gains Drizzle as an additional ability; +Water typing; Life Dew heals 1/3 max HP in rain."
+				"stage1": {
+					"name": "Rainfall",
+					"trigger": "Upon using a Water-type status move",
+					"effect": "Gains Drizzle as an additional ability; +Water typing; Life Dew heals 1/3 max HP in rain."
+				},
+				"stage2": {
+					"name": "Downpour",
+					"trigger": "If user has spent five consecutive turns in Rain",
+					"effect": "Additional Drizzle ability replaced with Primordial Sea."
+				}
 			},
-			"B2": {
-				"path": 2,
-				"pathName": "Hydro Affinity",
-				"name": "Downpour",
-				"trigger": "If user has spent five consecutive turns in Rain",
-				"effect": "Additional Drizzle ability replaced with Primordial Sea."
-			},
-			"C1": {
+			"C": {
 				"path": 3,
 				"pathName": "Ectoplasm",
-				"name": "Rest in Peace",
-				"trigger": "Upon using Curse",
-				"effect": "Gain Wandering Spirit as an additional ability; +Ghost typing; User's Poison-type moves become Ghost type. (applied after using non-ghost Curse)"
-			},
-			"C2": {
-				"path": 3,
-				"pathName": "Ectoplasm",
-				"name": "Oozing",
-				"trigger": "Upon inflicting Curse on a target",
-				"effect": "User's damaging moves gain a partial trapping effect that lasts for two turns"
+				"stage1": {
+					"name": "Rest in Peace",
+					"trigger": "Upon using Curse",
+					"effect": "Gain Wandering Spirit as an additional ability; +Ghost typing; User's Poison-type moves become Ghost type. (applied after using non-ghost Curse)"
+				},
+				"stage2": {
+					"name": "Oozing",
+					"trigger": "Upon inflicting Curse on a target",
+					"effect": "User's damaging moves gain a partial trapping effect that lasts for two turns"
+				}
 			}
 		}
 	},
 	"grapploct": {
 		"pokemon": "Grapploct",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"pathName": "Path A",
-				"name": "Thewed Throw",
-				"trigger": "Grapploct forces a target to switch out with Circle Throw.",
-				"effect": "Circle Throw is replaced with Storm Throw, Grapploct's Defense and Special Defense are permanently raised by 1 stage, and Grapploct's Speed is permanently raised by 1 stage."
+				"stage1": {
+					"name": "Thewed Throw",
+					"trigger": "Grapploct forces a target to switch out with Circle Throw.",
+					"effect": "Circle Throw is replaced with Storm Throw, Grapploct's Defense and Special Defense are permanently raised by 1 stage, and Grapploct's Speed is permanently raised by 1 stage."
+				},
+				"stage2": {
+					"name": "Critical Claim",
+					"trigger": "Grapploct lands a critical hit.",
+					"effect": "Grapploct has the Water-type added to them, effectively making them have two types. If Grapploct knows at least one physical Water-type move, the foremost one is replaced with Surging Strikes."
+				},
+				"stage3": {
+					"name": "Octagonal Outburst",
+					"trigger": "Grapploct lands 7 more critical hits.",
+					"effect": "Grapploct's attacks that would result in a critical hit ignore immunities provided by the target's type, Ability, or statuses. If Grapploct strikes with a critical hit, the damage is multiplied by 1.3."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Path A",
-				"name": "Critical Claim",
-				"trigger": "Grapploct lands a critical hit.",
-				"effect": "Grapploct has the Water-type added to them, effectively making them have two types. If Grapploct knows at least one physical Water-type move, the foremost one is replaced with Surging Strikes."
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Path A",
-				"name": "Octagonal Outburst",
-				"trigger": "Grapploct lands 7 more critical hits.",
-				"effect": "Grapploct's attacks that would result in a critical hit ignore immunities provided by the target's type, Ability, or statuses. If Grapploct strikes with a critical hit, the damage is multiplied by 1.3."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
-				"pathName": "Path B",
-				"name": "Lock and Load",
-				"trigger": "Grapploct uses Octolock.",
-				"effect": "If an opposing Pokémon is prevented from choosing to switch out, at the end of each turn their Attack and Special Attack are lowered by 1 stage."
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Path B",
-				"name": "Lock In",
-				"trigger": "Grapploct has prevented opposing Pokémon from choosing to switch out for 3 turns.",
-				"effect": "If an opposing Pokémon attempts to use a move that switches them out, that move fails and Grapploct restores 1/4 of their maximum HP, rounded down."
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Path B",
-				"name": "Lock Down",
-				"trigger": "Grapploct hits a target with an attack for 7/8 of their maximum HP or more.",
-				"effect": "Prevents opposing Pokémon from choosing to switch out, unless they are holding a Shed Shell or are a Ghost-type."
+				"stage1": {
+					"name": "Lock and Load",
+					"trigger": "Grapploct uses Octolock.",
+					"effect": "If an opposing Pokémon is prevented from choosing to switch out, at the end of each turn their Attack and Special Attack are lowered by 1 stage."
+				},
+				"stage2": {
+					"name": "Lock In",
+					"trigger": "Grapploct has prevented opposing Pokémon from choosing to switch out for 3 turns.",
+					"effect": "If an opposing Pokémon attempts to use a move that switches them out, that move fails and Grapploct restores 1/4 of their maximum HP, rounded down."
+				},
+				"stage3": {
+					"name": "Lock Down",
+					"trigger": "Grapploct hits a target with an attack for 7/8 of their maximum HP or more.",
+					"effect": "Prevents opposing Pokémon from choosing to switch out, unless they are holding a Shed Shell or are a Ghost-type."
+				}
 			}
 		}
 	},
 	"guzzlord": {
 		"pokemon": "Guzzlord",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Greed",
-				"name": "Hungry",
-				"trigger": "Guzzlord uses Crunch",
-				"effect": "All biting moves now remove the target's item, and heal Guzzlord for 20% of its HP if an item is removed. Guzzlord learns the move Psychic Fangs."
+				"stage1": {
+					"name": "Hungry",
+					"trigger": "Guzzlord uses Crunch",
+					"effect": "All biting moves now remove the target's item, and heal Guzzlord for 20% of its HP if an item is removed. Guzzlord learns the move Psychic Fangs."
+				},
+				"stage2": {
+					"name": "Gaping Jaw",
+					"trigger": "Guzzlord remains on the field for 6 turns without switching out",
+					"effect": "Guzzlord eats its own held item, immediately restoring its HP to 100%. When Guzzlord gets below 50% HP, it eats a random ally's item and heals for 25% of its HP, unless the item cannot be removed by normal means."
+				},
+				"stage3": {
+					"name": "Galactic Buffet",
+					"trigger": "All items have been removed on your team, not including items that cannot be removed by normal means",
+					"effect": "Beast Boost now raises all stats by 1, instead of the highest stat, and also heals Guzzlord by 25% HP."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Greed",
-				"name": "Gaping Jaw",
-				"trigger": "Guzzlord remains on the field for 6 turns without switching out",
-				"effect": "Guzzlord eats its own held item, immediately restoring its HP to 100%. When Guzzlord gets below 50% HP, it eats a random ally's item and heals for 25% of its HP, unless the item cannot be removed by normal means."
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Greed",
-				"name": "Galactic Buffet",
-				"trigger": "All items have been removed on your team, not including items that cannot be removed by normal means",
-				"effect": "Beast Boost now raises all stats by 1, instead of the highest stat, and also heals Guzzlord by 25% HP."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Gluttony",
-				"name": "Pathogen Clearance",
-				"trigger": "Guzzlord gets inflicted with a Status Effect of any sort",
-				"effect": "Guzzlord removes its own status effect, and gives it to the opponent."
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Gluttony",
-				"name": "Health Concern",
-				"trigger": "Guzzlord is inflicted with a second Status Effect, or is hit by a Poison move.",
-				"effect": "Guzzlord removes any active status effects, and gives it to the opponent. Guzzlord now uses Belch at the end of every turn it is active, even if it has not eaten a berry, and gains the Poison type."
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Gluttony",
-				"name": "Rapid Emesis",
-				"trigger": "Guzzlord eliminates an opponent with Belch",
-				"effect": "Guzzlord uses Belch after every attack it uses, and every time it is hit by an attack, and at the end of every turn."
+				"stage1": {
+					"name": "Pathogen Clearance",
+					"trigger": "Guzzlord gets inflicted with a Status Effect of any sort",
+					"effect": "Guzzlord removes its own status effect, and gives it to the opponent."
+				},
+				"stage2": {
+					"name": "Health Concern",
+					"trigger": "Guzzlord is inflicted with a second Status Effect, or is hit by a Poison move.",
+					"effect": "Guzzlord removes any active status effects, and gives it to the opponent. Guzzlord now uses Belch at the end of every turn it is active, even if it has not eaten a berry, and gains the Poison type."
+				},
+				"stage3": {
+					"name": "Rapid Emesis",
+					"trigger": "Guzzlord eliminates an opponent with Belch",
+					"effect": "Guzzlord uses Belch after every attack it uses, and every time it is hit by an attack, and at the end of every turn."
+				}
 			}
 		}
 	},
 	"hitmontop": {
 		"pokemon": "Hitmontop",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Spin to Win",
-				"trigger": "User successfully uses Rapid Spin",
-				"effect": "User gains Scrappy on top of its original ability"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Pro Skater",
-				"trigger": "User successfully uses Triple Axel",
-				"effect": "User gains Ice-type on top of its original type"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Fresh Kicks",
-				"trigger": "User successfully uses Triple Kick",
-				"effect": "User's Triple Kick drops the target's Defense with each hit"
+				"stage1": {
+					"name": "Spin to Win",
+					"trigger": "User successfully uses Rapid Spin",
+					"effect": "User gains Scrappy on top of its original ability"
+				},
+				"stage2": {
+					"name": "Pro Skater",
+					"trigger": "User successfully uses Triple Axel",
+					"effect": "User gains Ice-type on top of its original type"
+				},
+				"stage3": {
+					"name": "Fresh Kicks",
+					"trigger": "User successfully uses Triple Kick",
+					"effect": "User's Triple Kick drops the target's Defense with each hit"
+				}
 			}
 		}
 	},
 	"illumise": {
 		"pokemon": "Illumise",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Volbeat Support",
-				"trigger": "User successfully uses Encore",
-				"effect": "User gains Tail Glow as a 5th move"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Illumise Support",
-				"trigger": "User successfully uses Tail Glow",
-				"effect": "User gains Tinted Lens on top of its original ability"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Double Trouble",
-				"trigger": "User KOs a Pokemon",
-				"effect": "User gains Parental Bond, and its Prankster-boosted moves now ignore Dark immunity"
+				"stage1": {
+					"name": "Volbeat Support",
+					"trigger": "User successfully uses Encore",
+					"effect": "User gains Tail Glow as a 5th move"
+				},
+				"stage2": {
+					"name": "Illumise Support",
+					"trigger": "User successfully uses Tail Glow",
+					"effect": "User gains Tinted Lens on top of its original ability"
+				},
+				"stage3": {
+					"name": "Double Trouble",
+					"trigger": "User KOs a Pokemon",
+					"effect": "User gains Parental Bond, and its Prankster-boosted moves now ignore Dark immunity"
+				}
 			}
 		}
 	},
 	"incineroar": {
 		"pokemon": "Incineroar",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Flinching Forecast",
-				"trigger": "Incineroar hits a target with Fake Out.",
-				"effect": "Incineroar's Normal-type moves become Fire-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects."
-			},
-			"A2": {
-				"path": 1,
-				"name": "The Fake Out Brothers",
-				"trigger": "Incineroar switches out with Parting Shot.",
-				"effect": "Incineroar Transforms into a Rillaboom with predetermined moves, item, and Ability, keeping the same HP stat, EV allocations, and level as Incineroar. Rillaboom's Normal-type moves become Grass-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects. If Rillaboom switches out with U-turn, they will Transform back into Incineroar with their original moves. Transformations are repeatable."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Unstoppable Cycling",
-				"trigger": "Both Incineroar and Rillaboom attack and knock out another Pokémon.",
-				"effect": "Incineroar immediately uses Parting Shot after hitting a target with Fake Out. Rillaboom immediately uses U-turn after hitting a target with Fake Out."
+				"stage1": {
+					"name": "Flinching Forecast",
+					"trigger": "Incineroar hits a target with Fake Out.",
+					"effect": "Incineroar's Normal-type moves become Fire-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects."
+				},
+				"stage2": {
+					"name": "The Fake Out Brothers",
+					"trigger": "Incineroar switches out with Parting Shot.",
+					"effect": "Incineroar Transforms into a Rillaboom with predetermined moves, item, and Ability, keeping the same HP stat, EV allocations, and level as Incineroar. Rillaboom's Normal-type moves become Grass-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects. If Rillaboom switches out with U-turn, they will Transform back into Incineroar with their original moves. Transformations are repeatable."
+				},
+				"stage3": {
+					"name": "Unstoppable Cycling",
+					"trigger": "Both Incineroar and Rillaboom attack and knock out another Pokémon.",
+					"effect": "Incineroar immediately uses Parting Shot after hitting a target with Fake Out. Rillaboom immediately uses U-turn after hitting a target with Fake Out."
+				}
 			}
 		}
 	},
 	"ironthorns": {
 		"pokemon": "Iron Thorns",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Recoil Dampener",
-				"trigger": "Lose over 30% of your health from recoil damage",
-				"effect": "The user becomes immune to recoil damage, and their attacks deal 1.2x damage."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Overclock Engine",
-				"trigger": "Knock out a Pokemon while Quark Drive is active.",
-				"effect": "The effect of Quark Drive is always active."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Iron Thorns Mk. 2",
-				"trigger": "Have the effects of Quark Drive be active for 10 turns.",
-				"effect": "The user becomes Electric/Steel, increases Attack and Speed by 1 stage, and gains Iron Head as a 5th move."
+				"stage1": {
+					"name": "Recoil Dampener",
+					"trigger": "Lose over 30% of your health from recoil damage",
+					"effect": "The user becomes immune to recoil damage, and their attacks deal 1.2x damage."
+				},
+				"stage2": {
+					"name": "Overclock Engine",
+					"trigger": "Knock out a Pokemon while Quark Drive is active.",
+					"effect": "The effect of Quark Drive is always active."
+				},
+				"stage3": {
+					"name": "Iron Thorns Mk. 2",
+					"trigger": "Have the effects of Quark Drive be active for 10 turns.",
+					"effect": "The user becomes Electric/Steel, increases Attack and Speed by 1 stage, and gains Iron Head as a 5th move."
+				}
 			}
 		}
 	},
 	"keldeo": {
 		"pokemon": "Keldeo",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Un pour tous",
-				"trigger": "After switching out for the first time",
-				"effect": "Uses Pain Split on switch-in."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Tous pour un",
-				"trigger": "Upon getting a KO with Secret Sword",
-				"effect": "Sharpness is added as an additional ability."
-			},
-			"A3": {
-				"path": 1,
-				"name": "BWmaxxing",
-				"trigger": "If current weather is Rain",
-				"effect": "Speed 1.5x"
+				"stage1": {
+					"name": "Un pour tous",
+					"trigger": "After switching out for the first time",
+					"effect": "Uses Pain Split on switch-in."
+				},
+				"stage2": {
+					"name": "Tous pour un",
+					"trigger": "Upon getting a KO with Secret Sword",
+					"effect": "Sharpness is added as an additional ability."
+				},
+				"stage3": {
+					"name": "BWmaxxing",
+					"trigger": "If current weather is Rain",
+					"effect": "Speed 1.5x"
+				}
 			}
 		}
 	},
 	"ledian": {
 		"pokemon": "Ledian",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Hey guys!",
-				"trigger": "Upon being sent onto the field",
-				"effect": "Gain Ice Punch, Fire Punch and Thunder Punch as additional moves. This mon ignores Stealth Rocks and gains +1 to both defenses on entry."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Heh, it's my Ja-Ledian!",
-				"trigger": "Upon using 3 different Punching Moves",
-				"effect": "Gain an Omniboost. This mon's Attack is raised after using a Punching move."
-			},
-			"A3": {
-				"path": 1,
-				"name": "LAST JA-LEDIAN!",
-				"trigger": "Upon KOing a Mon",
-				"effect": "The user becomes the type of the move it's using before it uses it (Gen 8 Libero). The user's Punching Moves are 1.5x stronger. The ability Sheer Force is added onto the user's already existing ability. Gain an additional Omniboost."
+				"stage1": {
+					"name": "Hey guys!",
+					"trigger": "Upon being sent onto the field",
+					"effect": "Gain Ice Punch, Fire Punch and Thunder Punch as additional moves. This mon ignores Stealth Rocks and gains +1 to both defenses on entry."
+				},
+				"stage2": {
+					"name": "Heh, it's my Ja-Ledian!",
+					"trigger": "Upon using 3 different Punching Moves",
+					"effect": "Gain an Omniboost. This mon's Attack is raised after using a Punching move."
+				},
+				"stage3": {
+					"name": "LAST JA-LEDIAN!",
+					"trigger": "Upon KOing a Mon",
+					"effect": "The user becomes the type of the move it's using before it uses it (Gen 8 Libero). The user's Punching Moves are 1.5x stronger. The ability Sheer Force is added onto the user's already existing ability. Gain an additional Omniboost."
+				}
 			}
 		}
 	},
 	"lilliganthisui": {
 		"pokemon": "Lilligant-Hisui",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Hustler's University",
-				"trigger": "Upon missing a move",
-				"effect": "Gain the Protosynthesis buff."
-			},
-			"A2": {
-				"path": 1,
-				"name": "BM",
-				"trigger": "Upon getting a KO with no positive stat changes",
-				"effect": "Uses Victory Dance."
-			},
-			"A3": {
-				"path": 1,
-				"name": "I can't see without my glasses",
-				"trigger": "Upon missing two moves",
-				"effect": "Gain Compound Eyes as an additional ability."
+				"stage1": {
+					"name": "Hustler's University",
+					"trigger": "Upon missing a move",
+					"effect": "Gain the Protosynthesis buff."
+				},
+				"stage2": {
+					"name": "BM",
+					"trigger": "Upon getting a KO with no positive stat changes",
+					"effect": "Uses Victory Dance."
+				},
+				"stage3": {
+					"name": "I can't see without my glasses",
+					"trigger": "Upon missing two moves",
+					"effect": "Gain Compound Eyes as an additional ability."
+				}
 			}
 		}
 	},
 	"lunatone": {
 		"pokemon": "Lunatone",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Use Cosmic Power 1 time",
-				"effect": "Lunatone restores 1/4 max HP each time after using Cosmic Power"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Use Cosmic Power 3 times",
-				"effect": "Lunatone's Speed is boosted by 1.5x"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "Use Cosmic Power 6 times",
-				"effect": "Lunatone permanently gains the effects of Power Herb (charge moves no longer require a turn to charge)"
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Use Cosmic Power 1 time",
+					"effect": "Lunatone restores 1/4 max HP each time after using Cosmic Power"
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Use Cosmic Power 3 times",
+					"effect": "Lunatone's Speed is boosted by 1.5x"
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "Use Cosmic Power 6 times",
+					"effect": "Lunatone permanently gains the effects of Power Herb (charge moves no longer require a turn to charge)"
+				}
 			}
 		}
 	},
 	"luxray": {
 		"pokemon": "Luxray",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Land Supercell Slam 3 times.",
-				"effect": "Physical moves do 1.5x damage."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "On losing more than 2/3 of its HP.",
-				"effect": "Speed is raised by 1 stage."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "On getting Intimidated.",
-				"effect": "Intimidates the foe as well."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Land Supercell Slam 3 times.",
+					"effect": "Physical moves do 1.5x damage."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "On losing more than 2/3 of its HP.",
+					"effect": "Speed is raised by 1 stage."
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "On getting Intimidated.",
+					"effect": "Intimidates the foe as well."
+				}
 			}
 		}
 	},
 	"manectric": {
 		"pokemon": "Manectric",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Jolted",
-				"name": "Charged Canine",
-				"trigger": "Use Charge",
-				"effect": "Electric Terrain is set."
+				"stage1": {
+					"name": "Charged Canine",
+					"trigger": "Use Charge",
+					"effect": "Electric Terrain is set."
+				},
+				"stage2": {
+					"name": "Heightened Voltage",
+					"trigger": "Manectric eliminates a foe with an Electric move",
+					"effect": "Manectric Mega Evolves, and Electric Terrain is set if it is not already active"
+				},
+				"stage3": {
+					"name": "Overclocked",
+					"trigger": "Manectric Faints",
+					"effect": "Manectric sets Electric Terrain if it is not already active, and uses Rising Voltage."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Jolted",
-				"name": "Heightened Voltage",
-				"trigger": "Manectric eliminates a foe with an Electric move",
-				"effect": "Manectric Mega Evolves, and Electric Terrain is set if it is not already active"
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Jolted",
-				"name": "Overclocked",
-				"trigger": "Manectric Faints",
-				"effect": "Manectric sets Electric Terrain if it is not already active, and uses Rising Voltage."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Dark Path",
-				"name": "Burning Heart",
-				"trigger": "Uses Flamethrower",
-				"effect": "Manectric gains the Fire type"
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Dark Path",
-				"name": "Hell Hound",
-				"trigger": "Manectric switches in 3 times throughout the match, after becoming Fire type",
-				"effect": "Manectric Mega Evolves, keeping its Fire type after Mega Evolution, and gains +1 Special Attack"
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Dark Path",
-				"name": "Fetch Me Their Souls",
-				"trigger": "Manectric uses a Super Effective Fire attack on an opponent",
-				"effect": "Manectric gains the secondary ability Magic Guard, and Flamethrower is replaced with Mind Blown"
+				"stage1": {
+					"name": "Burning Heart",
+					"trigger": "Uses Flamethrower",
+					"effect": "Manectric gains the Fire type"
+				},
+				"stage2": {
+					"name": "Hell Hound",
+					"trigger": "Manectric switches in 3 times throughout the match, after becoming Fire type",
+					"effect": "Manectric Mega Evolves, keeping its Fire type after Mega Evolution, and gains +1 Special Attack"
+				},
+				"stage3": {
+					"name": "Fetch Me Their Souls",
+					"trigger": "Manectric uses a Super Effective Fire attack on an opponent",
+					"effect": "Manectric gains the secondary ability Magic Guard, and Flamethrower is replaced with Mind Blown"
+				}
 			}
 		}
 	},
 	"meganium": {
 		"pokemon": "Meganium",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Solar Power",
-				"trigger": "KO a Pokémon using Solar Beam (can activate multiple times)",
-				"effect": "Uses Growth (even though it doesn't have it in its moveset or movepool)."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Floral Stacking",
-				"trigger": "Use Synthesis successfully as base Meganium",
-				"effect": "Change form to Meganium-Mega; changes ability to Mega Sol."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Photosynthesis",
-				"trigger": "Upon using Synthesis as Meganium-Mega (activates once per switch-in)",
-				"effect": "Gain +1 Special Attack."
+				"stage1": {
+					"name": "Solar Power",
+					"trigger": "KO a Pokémon using Solar Beam (can activate multiple times)",
+					"effect": "Uses Growth (even though it doesn't have it in its moveset or movepool)."
+				},
+				"stage2": {
+					"name": "Floral Stacking",
+					"trigger": "Use Synthesis successfully as base Meganium",
+					"effect": "Change form to Meganium-Mega; changes ability to Mega Sol."
+				},
+				"stage3": {
+					"name": "Photosynthesis",
+					"trigger": "Upon using Synthesis as Meganium-Mega (activates once per switch-in)",
+					"effect": "Gain +1 Special Attack."
+				}
 			}
 		}
 	},
 	"meowth": {
 		"pokemon": "Meowth",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "That's Right!",
-				"trigger": "Upon using Fake Out",
-				"effect": "The users Physical moves cannot miss. Increase you Attack, Defense and Special Defense by 1. (Note: None of these paths can start until That's Right has been completed, completing That's Right does not lock you out of completing the other paths. You are only locked onto a path after completing a second Mutation)"
+				"stage1": {
+					"name": "That's Right!",
+					"trigger": "Upon using Fake Out",
+					"effect": "The users Physical moves cannot miss. Increase you Attack, Defense and Special Defense by 1. (Note: None of these paths can start until That's Right has been completed, completing That's Right does not lock you out of completing the other paths. You are only locked onto a path after completing a second Mutation)"
+				},
+				"stage2": {
+					"name": "Gold Rush",
+					"trigger": "Upon using a Normal type move",
+					"effect": "This Pokemon becomes Gigantamax Meowth and stays Gigantamaxed until switch-out. Fake Out is replaced with Body Slam. Gold Rush no longer Confuses."
+				},
+				"stage3": {
+					"name": "Gonna Be Gold Rushed",
+					"trigger": "Upon using G-Max Gold Rush",
+					"effect": "Meowth's Ability is replaced with Good as Gold. Your move's base power are multiplied by 1 + (X x 0.1) where X is how many times you scattered Coins on the field. This mon heals 1/8th after using a normal type move."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"name": "Gold Rush",
-				"trigger": "Upon using a Normal type move",
-				"effect": "This Pokemon becomes Gigantamax Meowth and stays Gigantamaxed until switch-out. Fake Out is replaced with Body Slam. Gold Rush no longer Confuses."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Gonna Be Gold Rushed",
-				"trigger": "Upon using G-Max Gold Rush",
-				"effect": "Meowth's Ability is replaced with Good as Gold. Your move's base power are multiplied by 1 + (X x 0.1) where X is how many times you scattered Coins on the field. This mon heals 1/8th after using a normal type move."
-			},
-			"B2": {
+			"B": {
 				"path": 2,
-				"name": "Darkened Heart",
-				"trigger": "Upon using a Dark type move",
-				"effect": "Transform into Persian-Alola. This mon still gains the effect of eviolite. Its new ability is fur coat. Fake Out is replaced with Parting Shot."
+				"stage1": {
+					"name": "That's Right!",
+					"trigger": "Upon using Fake Out",
+					"effect": "The users Physical moves cannot miss. Increase you Attack, Defense and Special Defense by 1. (Note: None of these paths can start until That's Right has been completed, completing That's Right does not lock you out of completing the other paths. You are only locked onto a path after completing a second Mutation)"
+				},
+				"stage2": {
+					"name": "Darkened Heart",
+					"trigger": "Upon using a Dark type move",
+					"effect": "Transform into Persian-Alola. This mon still gains the effect of eviolite. Its new ability is fur coat. Fake Out is replaced with Parting Shot."
+				},
+				"stage3": {
+					"name": "Darker Yet Darker",
+					"trigger": "Upon using Parting Shot)",
+					"effect": "Gain Dark Aura in addition to whatever ability you already have. Non-STAB moves gain STAB against itemless opponents."
+				}
 			},
-			"B3": {
-				"path": 2,
-				"name": "Darker Yet Darker",
-				"trigger": "Upon using Parting Shot)",
-				"effect": "Gain Dark Aura in addition to whatever ability you already have. Non-STAB moves gain STAB against itemless opponents."
-			},
-			"C2": {
+			"C": {
 				"path": 3,
-				"name": "Steely Spirit",
-				"trigger": "Upon using a Steel type move)",
-				"effect": "Transform into Perrserker. This mon still gains the effect of eviolite. Its new ability is Steely Spirit. Fake Out is replaced with Close Combat."
-			},
-			"C3": {
-				"path": 3,
-				"name": "Steel Soul",
-				"trigger": "Upon using Iron Tail",
-				"effect": "Gain Tough Claws in addition to whatever ability you already have. Set Trick Room (one time only)."
+				"stage1": {
+					"name": "That's Right!",
+					"trigger": "Upon using Fake Out",
+					"effect": "The users Physical moves cannot miss. Increase you Attack, Defense and Special Defense by 1. (Note: None of these paths can start until That's Right has been completed, completing That's Right does not lock you out of completing the other paths. You are only locked onto a path after completing a second Mutation)"
+				},
+				"stage2": {
+					"name": "Steely Spirit",
+					"trigger": "Upon using a Steel type move)",
+					"effect": "Transform into Perrserker. This mon still gains the effect of eviolite. Its new ability is Steely Spirit. Fake Out is replaced with Close Combat."
+				},
+				"stage3": {
+					"name": "Steel Soul",
+					"trigger": "Upon using Iron Tail",
+					"effect": "Gain Tough Claws in addition to whatever ability you already have. Set Trick Room (one time only)."
+				}
 			}
 		}
 	},
 	"necrozma": {
 		"pokemon": "Necrozma",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Armageddon",
-				"trigger": "Boost your Special Attack by 2 stages with Meteor Beam without fainting.",
-				"effect": "Meteor Beam no longer charges, but also no longer boosts Special Attack. Activates once the 2nd Meteor Beam is used."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Kaleidoscope",
-				"trigger": "Survive a super-effective attack",
-				"effect": "If hit by a super-effective attack, deal 1/4th of the damage dealt to the attacker."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Parasite of the Stars",
-				"trigger": "Knock out a Pokemon while at 20% or less health",
-				"effect": "Transform into a copy of the opposing Pokemon that was knocked out. It gains the Psychic typing in addition to its previous typings and Photon Geyser as a 5th move. It heals to 50% health."
+				"stage1": {
+					"name": "Armageddon",
+					"trigger": "Boost your Special Attack by 2 stages with Meteor Beam without fainting.",
+					"effect": "Meteor Beam no longer charges, but also no longer boosts Special Attack. Activates once the 2nd Meteor Beam is used."
+				},
+				"stage2": {
+					"name": "Kaleidoscope",
+					"trigger": "Survive a super-effective attack",
+					"effect": "If hit by a super-effective attack, deal 1/4th of the damage dealt to the attacker."
+				},
+				"stage3": {
+					"name": "Parasite of the Stars",
+					"trigger": "Knock out a Pokemon while at 20% or less health",
+					"effect": "Transform into a copy of the opposing Pokemon that was knocked out. It gains the Psychic typing in addition to its previous typings and Photon Geyser as a 5th move. It heals to 50% health."
+				}
 			}
 		}
 	},
 	"oricorio": {
 		"pokemon": "Oricorio",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Improvised Dance",
-				"trigger": "Foe uses a move while this Pokémon is at max hp.",
-				"effect": "Said move gains the Dance flag."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Colorful Pirouette",
-				"trigger": "After using Revelation Dance",
-				"effect": "Changes this Pokémon’s primary type to a random new one."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Don’t Stop ‘til You Drop",
-				"trigger": "On Faint",
-				"effect": "All stats set to -3. Uses all currently learned Dance moves in slot order then faints."
+				"stage1": {
+					"name": "Improvised Dance",
+					"trigger": "Foe uses a move while this Pokémon is at max hp.",
+					"effect": "Said move gains the Dance flag."
+				},
+				"stage2": {
+					"name": "Colorful Pirouette",
+					"trigger": "After using Revelation Dance",
+					"effect": "Changes this Pokémon’s primary type to a random new one."
+				},
+				"stage3": {
+					"name": "Don’t Stop ‘til You Drop",
+					"trigger": "On Faint",
+					"effect": "All stats set to -3. Uses all currently learned Dance moves in slot order then faints."
+				}
 			}
 		}
 	},
 	"palossand": {
 		"pokemon": "Palossand",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Dusty Desert",
-				"trigger": "Palossand survives a move it is weak to.",
-				"effect": "Palossand permanently gains the Ability Sand Spit"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Cryptic Castle",
-				"trigger": "Palossand heals with Shore Up in Sandstorm.",
-				"effect": "Palossand’s damaging moves let it recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Final Fortress",
-				"trigger": "Palossand has healed a total of 250 HP.",
-				"effect": "Palossand Dynamaxes for 3 turns."
+				"stage1": {
+					"name": "Dusty Desert",
+					"trigger": "Palossand survives a move it is weak to.",
+					"effect": "Palossand permanently gains the Ability Sand Spit"
+				},
+				"stage2": {
+					"name": "Cryptic Castle",
+					"trigger": "Palossand heals with Shore Up in Sandstorm.",
+					"effect": "Palossand’s damaging moves let it recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
+				},
+				"stage3": {
+					"name": "Final Fortress",
+					"trigger": "Palossand has healed a total of 250 HP.",
+					"effect": "Palossand Dynamaxes for 3 turns."
+				}
 			}
 		}
 	},
 	"regidrago": {
 		"pokemon": "Regidrago",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Dragon's Zeal",
-				"trigger": "Regidrago uses a Dragon-type move.",
-				"effect": "Regidrago's Dragon-type moves have a minimum power of 90, except for multi-hit moves, and will always hit their target."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Dragon's Longevity",
-				"trigger": "Regidrago uses Dragon Energy at 1/2 or less of their maximum HP, rounded down.",
-				"effect": "Instantly, Regidrago restores 1/3 of their maximum HP, rounded half up. Regidrago's Dragon-type attacks recover 3/4 the HP lost by the target, rounded half up. If Big Root is held by Regidrago, the HP recovered is 1.3× normal, rounded half down."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Dragon's Onslaught",
-				"trigger": "Regidrago knocks out a Steel- or Fairy-type.",
-				"effect": "Regidrago's Dragon-type attacks have their type effectiveness against Steel and Fairy changed to be super effective. Regidrago's moves that match one of their types have a same-type attack bonus (STAB) of 2 instead of 1.5."
+				"stage1": {
+					"name": "Dragon's Zeal",
+					"trigger": "Regidrago uses a Dragon-type move.",
+					"effect": "Regidrago's Dragon-type moves have a minimum power of 90, except for multi-hit moves, and will always hit their target."
+				},
+				"stage2": {
+					"name": "Dragon's Longevity",
+					"trigger": "Regidrago uses Dragon Energy at 1/2 or less of their maximum HP, rounded down.",
+					"effect": "Instantly, Regidrago restores 1/3 of their maximum HP, rounded half up. Regidrago's Dragon-type attacks recover 3/4 the HP lost by the target, rounded half up. If Big Root is held by Regidrago, the HP recovered is 1.3× normal, rounded half down."
+				},
+				"stage3": {
+					"name": "Dragon's Onslaught",
+					"trigger": "Regidrago knocks out a Steel- or Fairy-type.",
+					"effect": "Regidrago's Dragon-type attacks have their type effectiveness against Steel and Fairy changed to be super effective. Regidrago's moves that match one of their types have a same-type attack bonus (STAB) of 2 instead of 1.5."
+				}
 			}
 		}
 	},
 	"regieleki": {
 		"pokemon": "Regieleki",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Counterhit!",
-				"trigger": "Use a Normal-type attack into a Ground-type target.",
-				"effect": "This attack is a guarenteed critical hit. After hit, Normal is added to this Pokemon's types."
-			},
-			"A2": {
-				"path": 1,
-				"name": "COMBO!!!",
-				"trigger": "Use a STAB Normal-type attack into a Ground-type target.",
-				"effect": "This Pokemon recovers 1/8 of its max HP and sets Electric Terrain."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Whiff...",
-				"trigger": "Use an Electric-type attack into a Ground-type target.",
-				"effect": "This Pokemon's type is reset to mono-Electric."
+				"stage1": {
+					"name": "Counterhit!",
+					"trigger": "Use a Normal-type attack into a Ground-type target.",
+					"effect": "This attack is a guarenteed critical hit. After hit, Normal is added to this Pokemon's types."
+				},
+				"stage2": {
+					"name": "COMBO!!!",
+					"trigger": "Use a STAB Normal-type attack into a Ground-type target.",
+					"effect": "This Pokemon recovers 1/8 of its max HP and sets Electric Terrain."
+				},
+				"stage3": {
+					"name": "Whiff...",
+					"trigger": "Use an Electric-type attack into a Ground-type target.",
+					"effect": "This Pokemon's type is reset to mono-Electric."
+				}
 			}
 		}
 	},
 	"rotom": {
 		"pokemon": "Rotom",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Functionality",
-				"trigger": "Rotom switches out using Volt Switch",
-				"effect": "Rotom gains access to Overheat, Hydro Pump, Leaf Storm, Blizzard and Air Slash"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Multipurpose",
-				"trigger": "Rotom uses either Overheat, Hydro Pump, Leaf Storm, Blizzard or Air Slash",
-				"effect": "Rotom changes form every time it uses a specific type of move:\nIf it uses Overheat, turn into Rotom-Heat.\nIf it uses Hydro Pump, turn into Rotom-Wash\nIf it uses Leaf Storm, turn into Rotom-Mow\nIf it uses Blizzard, turn into Rotom-Frost\nIf it uses Air Slash, turn into Rotom-Fan"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Infinite Warranty",
-				"trigger": "If Rotom lowers its stats with a move or misses a move",
-				"effect": "Rotom gains No Guard + Contrary"
+				"stage1": {
+					"name": "Functionality",
+					"trigger": "Rotom switches out using Volt Switch",
+					"effect": "Rotom gains access to Overheat, Hydro Pump, Leaf Storm, Blizzard and Air Slash"
+				},
+				"stage2": {
+					"name": "Multipurpose",
+					"trigger": "Rotom uses either Overheat, Hydro Pump, Leaf Storm, Blizzard or Air Slash",
+					"effect": "Rotom changes form every time it uses a specific type of move:\nIf it uses Overheat, turn into Rotom-Heat.\nIf it uses Hydro Pump, turn into Rotom-Wash\nIf it uses Leaf Storm, turn into Rotom-Mow\nIf it uses Blizzard, turn into Rotom-Frost\nIf it uses Air Slash, turn into Rotom-Fan"
+				},
+				"stage3": {
+					"name": "Infinite Warranty",
+					"trigger": "If Rotom lowers its stats with a move or misses a move",
+					"effect": "Rotom gains No Guard + Contrary"
+				}
 			}
 		}
 	},
 	"screamtail": {
 		"pokemon": "Scream Tail",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "aaah",
-				"trigger": "Scream Tail uses a sound-based status move.",
-				"effect": "Scream Tail's Protosynthesis Ability is permanently active, and cannot be suppressed or replaced by another Ability."
-			},
-			"A2": {
-				"path": 1,
-				"name": "aaaaaaaaah",
-				"trigger": "Scream Tail uses a sound-based attack.",
-				"effect": "Scream Tail's Normal-type moves become Fairy-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects."
-			},
-			"A3": {
-				"path": 1,
-				"name": "AAAAAAAAAH",
-				"trigger": "Scream Tail attacks and knocks out another Pokémon with a sound-based attack.",
-				"effect": "Scream Tail's sound-based attacks have a 100% chance to raise their Special Attack by 1 stage."
+				"stage1": {
+					"name": "aaah",
+					"trigger": "Scream Tail uses a sound-based status move.",
+					"effect": "Scream Tail's Protosynthesis Ability is permanently active, and cannot be suppressed or replaced by another Ability."
+				},
+				"stage2": {
+					"name": "aaaaaaaaah",
+					"trigger": "Scream Tail uses a sound-based attack.",
+					"effect": "Scream Tail's Normal-type moves become Fairy-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects."
+				},
+				"stage3": {
+					"name": "AAAAAAAAAH",
+					"trigger": "Scream Tail attacks and knocks out another Pokémon with a sound-based attack.",
+					"effect": "Scream Tail's sound-based attacks have a 100% chance to raise their Special Attack by 1 stage."
+				}
 			}
 		}
 	},
 	"seismitoad": {
 		"pokemon": "Seismitoad",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "When switching in for a fainted ally",
-				"effect": "Gain +1 Attack and Defense"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Upon falling below 1/2 max HP",
-				"effect": "Set Rain for 5 turns (8 if holding a Damp Rock)"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "When KO'd",
-				"effect": "Allies gain Aqua Ring upon switching in for the rest of the battle"
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "When switching in for a fainted ally",
+					"effect": "Gain +1 Attack and Defense"
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Upon falling below 1/2 max HP",
+					"effect": "Set Rain for 5 turns (8 if holding a Damp Rock)"
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "When KO'd",
+					"effect": "Allies gain Aqua Ring upon switching in for the rest of the battle"
+				}
 			}
 		}
 	},
 	"slowbro": {
 		"pokemon": "Slowbro",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Chonker",
-				"effect": "Gains the Aqua Ring effect."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Chungus",
-				"trigger": "While switching in",
-				"effect": "damage taken is reduced by 50%"
-			},
-			"A3": {
-				"path": 1,
-				"name": "My stupid chud son",
-				"trigger": "Upon restoring a total of 200% of max HP through any means",
-				"effect": "Changes into Slowbro-Mega, but keeps its movepool, ability and moveset."
+				"stage1": {
+					"name": "Chonker",
+					"trigger": "",
+					"effect": "Gains the Aqua Ring effect."
+				},
+				"stage2": {
+					"name": "Chungus",
+					"trigger": "While switching in",
+					"effect": "damage taken is reduced by 50%"
+				},
+				"stage3": {
+					"name": "My stupid chud son",
+					"trigger": "Upon restoring a total of 200% of max HP through any means",
+					"effect": "Changes into Slowbro-Mega, but keeps its movepool, ability and moveset."
+				}
 			}
 		}
 	},
 	"snom": {
 		"pokemon": "Snom",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "snom",
-				"trigger": "Upon being sent onto the field",
-				"effect": "Gain an Omni boost and set Snow on entry. Every move used drains the opponent of 5 levels and adds it to you. This mon is immune to hazards. This mon cannot have it's item knocked off. This mon gains access to Heal Order upon entry and is immune to status."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Snom",
-				"trigger": "Upon reaching level 115",
-				"effect": "You now increase your level by 10 upon every move instead of 5. Your opponent still loses 5 levels. All moves under 60 BP have +1 Priority."
-			},
-			"A3": {
-				"path": 1,
-				"name": "SNOM",
-				"trigger": "Upon KOing a Mon",
-				"effect": "The user's level is raised by 30 levels. Disable all previous effects. Your moves are now all 90 BP with +2 Priority. Gain another Omni Boost."
+				"stage1": {
+					"name": "snom",
+					"trigger": "Upon being sent onto the field",
+					"effect": "Gain an Omni boost and set Snow on entry. Every move used drains the opponent of 5 levels and adds it to you. This mon is immune to hazards. This mon cannot have it's item knocked off. This mon gains access to Heal Order upon entry and is immune to status."
+				},
+				"stage2": {
+					"name": "Snom",
+					"trigger": "Upon reaching level 115",
+					"effect": "You now increase your level by 10 upon every move instead of 5. Your opponent still loses 5 levels. All moves under 60 BP have +1 Priority."
+				},
+				"stage3": {
+					"name": "SNOM",
+					"trigger": "Upon KOing a Mon",
+					"effect": "The user's level is raised by 30 levels. Disable all previous effects. Your moves are now all 90 BP with +2 Priority. Gain another Omni Boost."
+				}
 			}
 		}
 	},
 	"tangrowth": {
 		"pokemon": "Tangrowth",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Upon being sent out for the first time",
-				"effect": "it gains Tangling Hair on top of its regular ability, and gains U-Turn as a 5th move."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Upon switching out for the 3rd time",
-				"effect": "the pokemon that replaces it heals 33% of its HP."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Mutation 3",
-				"trigger": "Upon ending the turn without its item",
-				"effect": "gains Wish as a 6th move."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Upon being sent out for the first time",
+					"effect": "it gains Tangling Hair on top of its regular ability, and gains U-Turn as a 5th move."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Upon switching out for the 3rd time",
+					"effect": "the pokemon that replaces it heals 33% of its HP."
+				},
+				"stage3": {
+					"name": "Mutation 3",
+					"trigger": "Upon ending the turn without its item",
+					"effect": "gains Wish as a 6th move."
+				}
 			}
 		}
 	},
 	"tatsugiri": {
 		"pokemon": "Tatsugiri",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Set the Stage",
-				"trigger": "Successfully clear hazards",
-				"effect": "The user uses Bulk Up."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Plan of Attack",
-				"trigger": "Survive a super-effective attack",
-				"effect": "Reduce the opponent’s Attack and Special Attack by 1 stage."
-			},
-			"A3": {
-				"path": 1,
-				"name": "This Means War",
-				"trigger": "The user faints",
-				"effect": "Transform into Dondozo, inheriting all stat changes."
+				"stage1": {
+					"name": "Set the Stage",
+					"trigger": "Successfully clear hazards",
+					"effect": "The user uses Bulk Up."
+				},
+				"stage2": {
+					"name": "Plan of Attack",
+					"trigger": "Survive a super-effective attack",
+					"effect": "Reduce the opponent’s Attack and Special Attack by 1 stage."
+				},
+				"stage3": {
+					"name": "This Means War",
+					"trigger": "The user faints",
+					"effect": "Transform into Dondozo, inheriting all stat changes."
+				}
 			}
 		}
 	},
 	"tinkaton": {
 		"pokemon": "Tinkaton",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Mutation 1",
-				"trigger": "Upon gaining a new item",
-				"effect": "its ability is replaced with Pixilate and Play Rough is replaced with Rapid Spin."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Mutation 2",
-				"trigger": "Upon reaching 25% HP or lower for the first time",
-				"effect": "its item is replaced with Assault Vest and it heals 33%."
+				"stage1": {
+					"name": "Mutation 1",
+					"trigger": "Upon gaining a new item",
+					"effect": "its ability is replaced with Pixilate and Play Rough is replaced with Rapid Spin."
+				},
+				"stage2": {
+					"name": "Mutation 2",
+					"trigger": "Upon reaching 25% HP or lower for the first time",
+					"effect": "its item is replaced with Assault Vest and it heals 33%."
+				}
 			}
 		}
 	},
 	"tornadustherian": {
 		"pokemon": "Tornadus-Therian",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Disastrous Forecast",
-				"name": "Howling Winds",
-				"trigger": "Tornadus uses a Wind move",
-				"effect": "Tornadus now has the secondary ability Delta Stream"
+				"stage1": {
+					"name": "Howling Winds",
+					"trigger": "Tornadus uses a Wind move",
+					"effect": "Tornadus now has the secondary ability Delta Stream"
+				},
+				"stage2": {
+					"name": "Storm Monarch",
+					"trigger": "Delta Stream weakens 2 otherwise Super Effective moves",
+					"effect": "Delta Stream now powers up Wind moves by 1.5x, and wind moves can no longer miss."
+				},
+				"stage3": {
+					"name": "King of the Storm",
+					"trigger": "Tornadus deals 300% worth of HP using Wind moves",
+					"effect": "Delta Stream remains permanent for as long as Tornadus is alive. At the end of every turn, the enemy side of the field is targeted by Hurricane, which cannot miss, and your side of the field is targeted by Gust, which cannot miss."
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Disastrous Forecast",
-				"name": "Storm Monarch",
-				"trigger": "Delta Stream weakens 2 otherwise Super Effective moves",
-				"effect": "Delta Stream now powers up Wind moves by 1.5x, and wind moves can no longer miss."
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Disastrous Forecast",
-				"name": "King of the Storm",
-				"trigger": "Tornadus deals 300% worth of HP using Wind moves",
-				"effect": "Delta Stream remains permanent for as long as Tornadus is alive. At the end of every turn, the enemy side of the field is targeted by Hurricane, which cannot miss, and your side of the field is targeted by Gust, which cannot miss."
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Eye of the Tornado",
-				"name": "North Winds",
-				"trigger": "Tornadus uses Defog",
-				"effect": "Defog now heals Tornadus by 20% upon every click"
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Eye of the Tornado",
-				"name": "Mending Winds",
-				"trigger": "Tornadus restores 150% worth of HP through any means",
-				"effect": "Defog now heals Tornadus by an extra 15%, depending on how many of your allies have fainted"
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Eye of the Tornado",
-				"name": "Tornado of Souls",
-				"trigger": "Tornadus is the last ally alive",
-				"effect": "Tailwind activates. Defog becomes Tornado of Souls (Flying, Special, 120BP, Wind/Sound Move, 16PP, power multiplied by 1+(X × 0.1) where X = fainted allies up to 5)"
+				"stage1": {
+					"name": "North Winds",
+					"trigger": "Tornadus uses Defog",
+					"effect": "Defog now heals Tornadus by 20% upon every click"
+				},
+				"stage2": {
+					"name": "Mending Winds",
+					"trigger": "Tornadus restores 150% worth of HP through any means",
+					"effect": "Defog now heals Tornadus by an extra 15%, depending on how many of your allies have fainted"
+				},
+				"stage3": {
+					"name": "Tornado of Souls",
+					"trigger": "Tornadus is the last ally alive",
+					"effect": "Tailwind activates. Defog becomes Tornado of Souls (Flying, Special, 120BP, Wind/Sound Move, 16PP, power multiplied by 1+(X × 0.1) where X = fainted allies up to 5)"
+				}
 			}
 		}
 	},
 	"trapinch": {
 		"pokemon": "Trapinch",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Pinch time",
-				"effect": "Additionally gain Gorilla Tactics as an ability."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Buzz off",
-				"effect": "Gain the Bug typing and U-Turn as a 5th move."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Last hurrah",
-				"effect": "This Pokémon's replacement gains U-Turn as an additional move."
+				"stage1": {
+					"name": "Pinch time",
+					"trigger": "",
+					"effect": "Additionally gain Gorilla Tactics as an ability."
+				},
+				"stage2": {
+					"name": "Buzz off",
+					"trigger": "",
+					"effect": "Gain the Bug typing and U-Turn as a 5th move."
+				},
+				"stage3": {
+					"name": "Last hurrah",
+					"trigger": "",
+					"effect": "This Pokémon's replacement gains U-Turn as an additional move."
+				}
 			}
 		}
 	},
 	"trubbish": {
 		"pokemon": "Trubbish",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"item": "Griseous Core",
-				"name": "Ascend",
-				"trigger": "Upon being hit by an attack and surviving (if holding the Griseous Core), 1 time only",
-				"effect": "This pokemon heals back to 100% HP and then becomes a poison/dark type, with its ability replaced by Levitate. It also gains malignant chain as a fifth move."
-			},
-			"A2": {
-				"path": 1,
-				"item": "Griseous Core",
-				"name": "Consume",
-				"trigger": "Upon applying poisoned or badly poisoned to a foe (if holding the Griseous Core) (can be activated multiple times)",
-				"effect": "This pokemon gains +1 special attack, +1 special defense and +1 speed."
-			},
-			"A3": {
-				"path": 1,
-				"item": "Griseous Core",
-				"name": "Assimilate",
-				"trigger": "Upon KOing a foe (if holding the Griseous Core), 1 time only",
-				"effect": "This pokemon transforms into Garbodor (all other mutations are still active)"
+				"stage1": {
+					"name": "Ascend",
+					"trigger": "Upon being hit by an attack and surviving (if holding the Griseous Core), 1 time only",
+					"effect": "This pokemon heals back to 100% HP and then becomes a poison/dark type, with its ability replaced by Levitate. It also gains malignant chain as a fifth move."
+				},
+				"stage2": {
+					"name": "Consume",
+					"trigger": "Upon applying poisoned or badly poisoned to a foe (if holding the Griseous Core) (can be activated multiple times)",
+					"effect": "This pokemon gains +1 special attack, +1 special defense and +1 speed."
+				},
+				"stage3": {
+					"name": "Assimilate",
+					"trigger": "Upon KOing a foe (if holding the Griseous Core), 1 time only",
+					"effect": "This pokemon transforms into Garbodor (all other mutations are still active)"
+				}
 			}
 		}
 	},
 	"typenull": {
 		"pokemon": "Type: Null",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
 				"pathName": "Newest Testament",
-				"name": "Repair",
-				"trigger": "Null needs to lose 50% of its HP",
-				"effect": "Gain Recover as an extra move. Recover will be edited to have 24PP."
+				"stage1": {
+					"name": "Repair",
+					"trigger": "Null needs to lose 50% of its HP",
+					"effect": "Gain Recover as an extra move. Recover will be edited to have 24PP."
+				},
+				"stage2": {
+					"name": "Fragmented",
+					"trigger": "Null must use the move Recover",
+					"effect": "Null gains a random Attacking move of a random type, above 65BP, but not a type of which it already has in its moveslots. (e.g: if type null known an ice move, it cannot pull another ice move)"
+				},
+				"stage3": {
+					"name": "Creating God",
+					"trigger": "Null must use a move of every type.",
+					"effect": "Null transforms into Arceus, Crush Claw is replaced with Judgment, and Eviolite is replaced with Leftovers"
+				}
 			},
-			"A2": {
-				"path": 1,
-				"pathName": "Newest Testament",
-				"name": "Fragmented",
-				"trigger": "Null must use the move Recover",
-				"effect": "Null gains a random Attacking move of a random type, above 65BP, but not a type of which it already has in its moveslots. (e.g: if type null known an ice move, it cannot pull another ice move)"
-			},
-			"A3": {
-				"path": 1,
-				"pathName": "Newest Testament",
-				"name": "Creating God",
-				"trigger": "Null must use a move of every type.",
-				"effect": "Null transforms into Arceus, Crush Claw is replaced with Judgment, and Eviolite is replaced with Leftovers"
-			},
-			"B1": {
+			"B": {
 				"path": 2,
 				"pathName": "Mechanical Mayhem",
-				"name": "Malfunction",
-				"trigger": "Null eliminates an opponent",
-				"effect": "Null gets its Speed boosted by 2 stages, and its Critical Hit ratio increases by 1 stage. Crush Claw's BP is increased to 95."
-			},
-			"B2": {
-				"path": 2,
-				"pathName": "Mechanical Mayhem",
-				"name": "Terminator",
-				"trigger": "Null must land a Critical Hit",
-				"effect": "Null's Normal moves now recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
-			},
-			"B3": {
-				"path": 2,
-				"pathName": "Mechanical Mayhem",
-				"name": "Emergency Shutdown",
-				"trigger": "Null must heal 300% worth of its HP using normal moves by draining.",
-				"effect": "Null gains the ability Huge Power. Type: Null is permantly trapped, and has a 3 turn Perish counter on it."
+				"stage1": {
+					"name": "Malfunction",
+					"trigger": "Null eliminates an opponent",
+					"effect": "Null gets its Speed boosted by 2 stages, and its Critical Hit ratio increases by 1 stage. Crush Claw's BP is increased to 95."
+				},
+				"stage2": {
+					"name": "Terminator",
+					"trigger": "Null must land a Critical Hit",
+					"effect": "Null's Normal moves now recover 2/3 the HP lost by the target, rounded half up. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down."
+				},
+				"stage3": {
+					"name": "Emergency Shutdown",
+					"trigger": "Null must heal 300% worth of its HP using normal moves by draining.",
+					"effect": "Null gains the ability Huge Power. Type: Null is permantly trapped, and has a 3 turn Perish counter on it."
+				}
 			}
 		}
 	},
 	"vanilluxe": {
 		"pokemon": "Vanilluxe",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Slushy Rushing",
-				"trigger": "get hit before attacking",
-				"effect": "Adds the ability Slush Rush on top of any other abilities"
-			},
-			"A2": {
-				"path": 1,
-				"name": "Aurora borealis",
-				"trigger": "Upon using Aurora Veil",
-				"effect": "Adds the ability Ice Body on top of any other abilities"
-			},
-			"A3": {
-				"path": 1,
-				"name": "Melted slush",
-				"trigger": "after being hit by a fire move (surviving or not) (can activate multiple times)",
-				"effect": "Use Hydro pump (before fainting if you are fainting)."
+				"stage1": {
+					"name": "Slushy Rushing",
+					"trigger": "get hit before attacking",
+					"effect": "Adds the ability Slush Rush on top of any other abilities"
+				},
+				"stage2": {
+					"name": "Aurora borealis",
+					"trigger": "Upon using Aurora Veil",
+					"effect": "Adds the ability Ice Body on top of any other abilities"
+				},
+				"stage3": {
+					"name": "Melted slush",
+					"trigger": "after being hit by a fire move (surviving or not) (can activate multiple times)",
+					"effect": "Use Hydro pump (before fainting if you are fainting)."
+				}
 			}
 		}
 	},
 	"weavile": {
 		"pokemon": "Weavile",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Crook",
-				"trigger": "After stealing an item once",
-				"effect": "all Dark type moves act like thief."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Master Jewel Thief",
-				"trigger": "After either nullifying or stealing 2 items, (includes gastro acid and knock off)",
-				"effect": "instead of stealing them you nullify their effect and the effect is applied to you."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Caught Red Handed",
-				"trigger": "If this Pokémon takes damage before stealing an opponents item",
-				"effect": "this Pokémon executes its move and then switches out to a chosen ally. Resets upon switch out."
+				"stage1": {
+					"name": "Crook",
+					"trigger": "After stealing an item once",
+					"effect": "all Dark type moves act like thief."
+				},
+				"stage2": {
+					"name": "Master Jewel Thief",
+					"trigger": "After either nullifying or stealing 2 items, (includes gastro acid and knock off)",
+					"effect": "instead of stealing them you nullify their effect and the effect is applied to you."
+				},
+				"stage3": {
+					"name": "Caught Red Handed",
+					"trigger": "If this Pokémon takes damage before stealing an opponents item",
+					"effect": "this Pokémon executes its move and then switches out to a chosen ally. Resets upon switch out."
+				}
 			}
 		}
 	},
 	"wyrdeer": {
 		"pokemon": "Wyrdeer",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"item": "Sticky Barb",
-				"name": "The Forbidden Path",
-				"trigger": "If Wyrdeer is holding a Sticky Barb at any point",
-				"effect": "Gains the moves Ice Beam, Blizzard, and Snowscape"
-			},
-			"A2": {
-				"path": 1,
-				"item": "Sticky Barb",
-				"name": "Proceed",
-				"trigger": "Upon using an Ice move",
-				"effect": "Permanently boost Wyrdeer's Sp. Atk by 1.5x, gain the Ice type, and gain Snow Warning as an additional ability"
-			},
-			"A3": {
-				"path": 1,
-				"item": "Sticky Barb",
-				"name": "Snowgrave",
-				"trigger": "Upon KOing an opponent with an Ice move",
-				"effect": "Add a 1 PP 100% accurate Sheer Cold to Wyrdeer's moveset. This move cannot be selected again after it is used"
+				"stage1": {
+					"name": "The Forbidden Path",
+					"trigger": "If Wyrdeer is holding a Sticky Barb at any point",
+					"effect": "Gains the moves Ice Beam, Blizzard, and Snowscape"
+				},
+				"stage2": {
+					"name": "Proceed",
+					"trigger": "Upon using an Ice move",
+					"effect": "Permanently boost Wyrdeer's Sp. Atk by 1.5x, gain the Ice type, and gain Snow Warning as an additional ability"
+				},
+				"stage3": {
+					"name": "Snowgrave",
+					"trigger": "Upon KOing an opponent with an Ice move",
+					"effect": "Add a 1 PP 100% accurate Sheer Cold to Wyrdeer's moveset. This move cannot be selected again after it is used"
+				}
 			}
 		}
 	},
 	"zoroarkhisui": {
 		"pokemon": "Zoroark-Hisui",
 		"mutations": {
-			"A1": {
+			"A": {
 				"path": 1,
-				"name": "Regenerative Illusion",
-				"trigger": "When this Pokémon first switches out",
-				"effect": "gains regenerator as a passive ability and is immune to hazards."
-			},
-			"A2": {
-				"path": 1,
-				"name": "Perfect Illusion",
-				"trigger": "After switching out a second time",
-				"effect": "gains 4 moves from the pokemon’s random battle set it’s disguising as. Resets on switch out."
-			},
-			"A3": {
-				"path": 1,
-				"name": "Corrupted Evolution",
-				"trigger": "After the third switch in",
-				"effect": "this Pokémon no longer pulls from Pokemon on your party and instead takes any random viable Pokemon in the format. Perfect Illusion still applies."
+				"stage1": {
+					"name": "Regenerative Illusion",
+					"trigger": "When this Pokémon first switches out",
+					"effect": "gains regenerator as a passive ability and is immune to hazards."
+				},
+				"stage2": {
+					"name": "Perfect Illusion",
+					"trigger": "After switching out a second time",
+					"effect": "gains 4 moves from the pokemon’s random battle set it’s disguising as. Resets on switch out."
+				},
+				"stage3": {
+					"name": "Corrupted Evolution",
+					"trigger": "After the third switch in",
+					"effect": "this Pokémon no longer pulls from Pokemon on your party and instead takes any random viable Pokemon in the format. Perfect Illusion still applies."
+				}
 			}
 		}
 	}

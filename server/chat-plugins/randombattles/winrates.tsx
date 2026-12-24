@@ -49,7 +49,7 @@ function getDefaultStats(): Stats {
 			gen9babyrandombattle: { mons: {} },
 			gen9chatbats: { mons: {} },
 			gen9touhoumonsrandombattle: { mons: {} },
-			gen9mixandmegalimitedsupplyrandombattle: { mons: {} },
+			gen9maximummutationsrandombattle: { mons: {} },
 			gen9superstaffbrosultimate: { mons: {} },
 			gen9championsrandombattle: { mons: {} },
 			gen9championsrandomdoublesbattle: { mons: {} },
@@ -186,7 +186,7 @@ async function collectStats(battle: RoomBattle, winner: ID, players: ID[]) {
 		// ladder is even more inactive, so an even lower threshold
 		eloFloor = 1000;
 	} else if (
-		format.mod === 'gen9mnmlimitedsupply' ||
+		format.mod === 'gen9ccapm26' ||
 		format.mod === 'gen9halloween' ||
 		format.mod === 'chatbats'
 	) {

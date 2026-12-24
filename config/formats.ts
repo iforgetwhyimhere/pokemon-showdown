@@ -1382,7 +1382,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		column: 3,
 	},
 	{
-		name: "[Gen 9] Maximum Mutation",
+		name: "[Gen 9] Maximum Mutations",
 		desc: `Pet Mods's Community Create a Pet Mod 2026! Every Pokemon has 3 "Mutations" that trigger in-battle and give them extra effects.`,
 		threads: [
 			`&bullet; <a href="https://www.smogon.com/forums/threads/3792696/">Smogon Thread</a>`,
@@ -1390,11 +1390,19 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			`&bullet; <a href="https://docs.google.com/spreadsheets/d/1x1Nz2d2M9EwlcvDzFvzSOKVo_mKHxP8p35a_h7zr-Os/edit?gid=1258363109#gid=1258363109">Sample Sets</a>`,
 		],
 		mod: 'gen9ccapm26',
-		debug: true,
+		debug: true, // delete before pr
 		searchShow: false,
 		ruleset: ['Standard Petmods'],
+		onBegin() {
+			for (const p of this.getAllPokemon()) {
+				p.m.mutations = { one: false, two: false, three: false };
+				p.m.mutationProgress = {};
+				p.m.abilities = [];
+			}
+		},
 		onSwitchIn(pokemon) {
-			pokemon.addVolatile(this.toID(pokemon.baseSpecies.baseSpecies));
+			const path = pokemon.m.mutationPath || '';
+			pokemon.addVolatile(this.toID(pokemon.baseSpecies.baseSpecies) + path);
 		},
 		onBeforeSwitchIn(pokemon) {
 			if (pokemon.m.abilities) {
@@ -1419,7 +1427,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		},
 	},
 	{
-		name: "[Gen 9] Maximum Mutation Random Battle",
+		name: "[Gen 9] Maximum Mutations Random Battle",
 		desc: `Pet Mods's Community Create a Pet Mod 2026! Every Pokemon has 3 "Mutations" that trigger in-battle and give them extra effects.`,
 		threads: [
 			`&bullet; <a href="https://www.smogon.com/forums/threads/3792696/">Smogon Thread</a>`,
@@ -1427,11 +1435,10 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 			`&bullet; <a href="https://docs.google.com/spreadsheets/d/1x1Nz2d2M9EwlcvDzFvzSOKVo_mKHxP8p35a_h7zr-Os/edit?gid=1258363109#gid=1258363109">Sample Sets</a>`,
 		],
 		mod: 'gen9ccapm26',
-		debug: true,
+		debug: true, // delete before pr
 		//searchShow: false,
-		ruleset: ['[Gen 9] Maximum Mutation'],
+		ruleset: ['[Gen 9] Maximum Mutations', '!Sleep Moves Clause', 'Sleep Clause Mod'],
 		team: 'randomMM',
-
 	},
 	{
 		name: "[Gen 9] ChatBats",
