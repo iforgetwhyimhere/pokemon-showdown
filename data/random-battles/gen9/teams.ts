@@ -1535,7 +1535,7 @@ export class RandomTeams {
 		for (const movename of set.movepool) {
 			movePool.push(this.dex.moves.get(movename).id);
 		}
-		const teraTypes = set.teraTypes!;
+		const teraTypes = set.teraTypes || [species.types[0]];
 		let teraType = this.sampleIfArray(teraTypes);
 
 		let ability = '';
@@ -1554,9 +1554,11 @@ export class RandomTeams {
 		// Get ability
 		ability = this.getAbility(types, moves, abilities, counter, teamDetails, species, isLead, isDoubles, teraType, role);
 
-		// Get items
-		// First, the priority items
-		item = this.getPriorityItem(ability, types, moves, counter, teamDetails, species, isLead, teraType, role, isDoubles);
+		if (set.items) {
+			item = this.sampleIfArray(set.items);
+		} else {
+			item = this.getPriorityItem(ability, types, moves, counter, teamDetails, species, isLead, teraType, role, isDoubles);
+		}
 		if (item === undefined) {
 			if (isDoubles) {
 				item = this.getDoublesItem(ability, types, moves, counter, teamDetails, species, isLead, teraType, role);
