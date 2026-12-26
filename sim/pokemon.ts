@@ -323,7 +323,10 @@ export class Pokemon {
 	 */
 	m: {
 		innate?: string, // Partners in Crime
+		innates?: string[], // Pokebilities
 		originalSpecies?: string, // Mix and Mega
+		revealed?: boolean // Data Preview
+		unchanged?: boolean, // Data Preview
 		[key: string]: any,
 	};
 
