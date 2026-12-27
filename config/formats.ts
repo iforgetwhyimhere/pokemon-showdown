@@ -651,13 +651,6 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		mod: 'gen9megarevolution',
 		team: 'randomMegaRevo',
 		ruleset: ['[Gen 9 NatDex] Mega Revolution', '!Team Preview'],
-		onBegin() {
-			this.add(
-				`raw|<div class="broadcast-green"><strong>Welcome to Mega Revolution!</strong><br>You can find our thread and metagame resources <a href="https://www.smogon.com/forums/threads//3778769/" target="_blank">here</a>.` +
-				`<br>Be sure to swing by the <a href="https://play.pokemonshowdown.com/petmods" target="_blank">Pet Mods room</a> to discuss the metagame and participate in roomtours!` +
-				`<br><b>Make sure to check out the <a href="https://docs.google.com/spreadsheets/d/1rAMQ2IN8SbomJNE7Pa8p0dw4-TwHcYWAva7HygODW-0/" target="_blank">spreadsheet</a> for the new evolutions!</b></div>`
-			);
-		},
 	},
 	{
 		name: "[Gen 5] UU",
@@ -1491,6 +1484,14 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		mod: 'gen9megarevolution',
 		ruleset: ['Standard NatDex', 'Data Preview'],
 		banlist: ['ND AG', 'ND Uber', 'Arena Trap', 'Moody', 'Shadow Tag', 'King\'s Rock', 'Light Clay', 'Quick Claw', 'Razor Fang', 'Baton Pass'],
+		onBegin() {
+			this.add('-rule', 'Pet Mod Sprites: Use Pet Mods sprites');
+			this.add(
+				`raw|<div class="broadcast-green"><strong>Welcome to Mega Revolution!</strong><br>You can find our thread and metagame resources <a href="https://www.smogon.com/forums/threads//3778769/" target="_blank">here</a>.` +
+				`<br>Be sure to swing by the <a href="https://play.pokemonshowdown.com/petmods" target="_blank">Pet Mods room</a> to discuss the metagame and participate in roomtours!` +
+				`<br><b>Make sure to check out the <a href="https://docs.google.com/spreadsheets/d/1rAMQ2IN8SbomJNE7Pa8p0dw4-TwHcYWAva7HygODW-0/" target="_blank">spreadsheet</a> for the new evolutions!</b></div>`
+			);
+		},
 	},
 
 	// Unofficial Metagames

@@ -1,7 +1,7 @@
 import { RandomTeams } from '../gen9/teams';
 
 export class RandomMegaRevo extends RandomTeams {
-	override randomSets: { [species: string]: RandomTeamsTypes.RandomSpeciesData } = { /*...require('./random-sets.json'),*/ ...require('../gen9/sets.json') };
+	override randomSets: { [species: string]: RandomTeamsTypes.RandomSpeciesData } = { /*...require('./sets.json'),*/ ...require('../gen9/sets.json') };
 
 	randomMegaRevoTeam() {
 		this.enforceNoDirectCustomBanlistChanges();

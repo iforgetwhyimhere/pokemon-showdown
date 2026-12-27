@@ -1,0 +1,101 @@
+{
+	"abresol": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Play Rough", "Knock Off", "Swords Dance", "Sucker Punch"],
+				"abilities": ["Magic Bounce"],
+				"teraTypes": ["???"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"abzolution": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Shadow Claw", "Night Slash", "Psycho Cut", "Shadow Sneak"],
+				"abilities": ["Sharpness"],
+				"teraTypes": ["???"],
+				"items": ["Choice Band"]
+			}
+		]
+	},
+	"aerodactylpresent": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Gunk Shot", "Dragon Dance", "Stone Edge", "Accelerock"],
+				"abilities": ["Tough Claws"],
+				"teraTypes": ["???"],
+				"items": ["Life Orb"]
+			}
+		]
+	},
+	"aggrondreadnought": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Dragon Tail", "Flip Turn", "Stealth Rock", "Heavy Slam"],
+				"abilities": ["Filter"],
+				"teraTypes": ["???"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"algrake": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Flip Turn", "Draco Meteor", "Toxic", "Sludge Bomb"],
+				"abilities": ["Regenerator"],
+				"teraTypes": ["???"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"asperitazul": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Core Enforcer", "Hyper Voice", "Defog", "Will-O-Wisp"],
+				"abilities": ["Pixilate"],
+				"teraTypes": ["???"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"atrociathan": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Dragon Dance", "Bitter Blade", "Waterfall", "Jaw Lock"],
+				"abilities": ["Intimidate"],
+				"teraTypes": ["???"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"aufcorse": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Wish", "Body Slam", "Spirit Break", "Tidy Up"],
+				"abilities": ["Regenerator"],
+				"teraTypes": ["???"],
+				"items": ["Leftovers"]
+			}
+		]
+	},
+	"auranegade": {
+		"level": 80,
+		"sets": [
+			{
+				"movepool": ["Swords Dance", "Bullet Punch", "Close Combat", "Meteor Mash"],
+				"abilities": ["Adaptability"],
+				"teraTypes": ["???"],
+				"items": ["Life Orb"]
+			}
+		]
+	}
+}
