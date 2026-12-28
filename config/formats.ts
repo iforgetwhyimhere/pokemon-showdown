@@ -88,6 +88,39 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		ruleset: ['Flat Rules', 'VGC Timer'],
 	},
 
+	// Likeshop Spotlight
+	///////////////////////////////////////////////////////////////////
+	{
+		section: "Likeshop Spotlight",
+	},
+	{
+		name: "[Gen 9] Iron Fist Random Battle",
+		threads: [
+			`<a href="https://www.smogon.com/forums/threads/3748853/">Smogon Thread</a>`,
+		],
+		mod: 'ironfist',
+		team: 'randomFist',
+		debug: true,
+		ruleset: [
+			'Standard Petmods', 'Mega Rayquaza Clause', '!Team Preview',
+			'Big Button Rule', 'MILF Rule', 'Ohmyrod Rule', 'Serious Rule', 'Mario Kart Wii Clause', 'I Love Hisui Rule', 'Circall Rule',
+		],
+		onValidateTeam(team, format, teamHas) {
+			const problems = [];
+			for (const set of team) {
+				for (const category of ['Fish', 'Diamond Hand', 'Hoenn', 'Bird', 'Trans']) {
+					if (this.dex.species.get(set.species).m[category]) problems.push(`${set.name} is a ${category}, which is banned.`);
+				}
+			};
+			if (problems.length) return problems;
+		},
+		onSwitchOut(pokemon) {
+			if (pokemon.baseSpecies.m.diamondHand) {
+				pokemon.side.addSlotCondition(pokemon, 'diamondhand');
+			}
+		},
+	},
+
 	// S/V Singles
 	///////////////////////////////////////////////////////////////////
 
@@ -1381,6 +1414,37 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	{
 		section: "Pet Mods",
 		column: 3,
+	},
+	{
+		name: "[Gen 9] Iron Fist",
+		threads: [
+			`<a href="https://www.smogon.com/forums/threads/3748853/">Smogon Thread</a>`,
+		],
+		mod: 'ironfist',
+		searchShow: false,
+		debug: true,
+		ruleset: [
+			'Standard Petmods', 'Mega Rayquaza Clause', 'Z-Move Clause',
+			'Big Button Rule', 'MILF Rule', 'Ohmyrod Rule', 'Serious Rule', 'Mario Kart Wii Clause', 'I Love Hisui Rule', 'Circall Rule',
+		],
+		banlist: [
+			'Baton Pass', 'King\'s Rock', 'Razor Fang', 'Moody', 'Absolite', 'Houndoominite', 'Blue Orb', 'Mario Kart Wii + Greatest Video Game of All Time',
+		],
+		unbanlist: ['Light of Ruin', 'Baddy Bad', 'Sappy Seed', 'Bouncy Bubble'],
+		onValidateTeam(team, format, teamHas) {
+			const problems = [];
+			for (const set of team) {
+				for (const category of ['Fish', 'Diamond Hand', 'Hoenn', 'Bird', 'Trans']) {
+					if (this.dex.species.get(set.species).m[category]) problems.push(`${set.name} is a ${category}, which is banned.`);
+				}
+			};
+			if (problems.length) return problems;
+		},
+		onSwitchOut(pokemon) {
+			if (pokemon.baseSpecies.m.diamondHand) {
+				pokemon.side.addSlotCondition(pokemon, 'diamondhand');
+			}
+		},
 	},
 	{
 		name: "[Gen 9] Mix and Mega: Limited Supply Random Battle",

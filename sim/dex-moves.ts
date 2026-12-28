@@ -274,6 +274,9 @@ export interface MoveData extends EffectData, MoveEventMethods, HitEffect {
 	isConfusionSelfHit?: boolean;
 	stallingMove?: boolean;
 	baseMove?: ID;
+
+	// Untyped for mod
+	m?: { [k: string]: any };
 }
 
 export type ModdedMoveData = (MoveData | Partial<Omit<MoveData, 'name'>> & {
