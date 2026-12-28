@@ -370,21 +370,9 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 		prevo: "Kangaskhan",
 		eggGroups: ["Monster"],
 	},
-	floette: {
-		inherit: true,
-		otherFormes: ["Floette-Eternal", "Floette-Ange"],
-		cosmeticFormes: undefined,
-		formeOrder: ["Floette", "Floette-Eternal", "Floette-Ange"],
-	},
-	floetteeternal: {
-		inherit: true,
-		changesFrom: "Floette",
-	},
-	floetteange: {
+	angette: {
 		num: 670,
-		name: "Floette-Ange",
-		baseSpecies: "Floette",
-		forme: "Ange",
+		name: "Angette",
 		types: ["Fairy", "Dark"],
 		gender: "F",
 		baseStats: { hp: 74, atk: 85, def: 94, spa: 135, spd: 138, spe: 28 },
@@ -393,8 +381,6 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 		weightkg: 100.8,
 		color: "White",
 		eggGroups: ["Undiscovered"],
-		cosmeticFormes: undefined,
-		changesFrom: "Floette-Eternal",
 	},
 	glimmora: {
 		inherit: true,
@@ -997,7 +983,7 @@ export const Pokedex: import('../../../sim/dex-species').ModdedSpeciesDataTable 
 		name: "Mountamel",
 		types: ["Fire", "Ground"],
 		baseStats: { hp: 100, atk: 100, def: 95, spa: 100, spd: 95, spe: 20 },
-		abilities: { 0: "Magma Armor", 1: "Dry Skin", H: "Anger Point" },
+		abilities: { 0: "Magma Armor", 1: "Dry Skin", H: "Sheer Force" },
 		heightm: 2.5,
 		weightkg: 320.5,
 		color: "Red",

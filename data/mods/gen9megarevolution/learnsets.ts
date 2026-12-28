@@ -2269,7 +2269,7 @@ export const Learnsets: import('../../../sim/dex-species').ModdedLearnsetDataTab
 			zapcannon: ["9L1"],
 		},
 	},
-	floetteange: {
+	angette: {
 		learnset: {
 			afteryou: ["9L1"],
 			allyswitch: ["9L1"],

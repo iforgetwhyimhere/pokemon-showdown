@@ -4849,267 +4849,267 @@ export const FormatsData: import('../../../sim/dex-species').ModdedSpeciesFormat
 	},
 
 	junglosaur: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	dracandescend: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	scorchyvern: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	tortonate: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	beewark: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	pidgeaether: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	gorochu: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	pikaraichu: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	cryognaw: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	snorest: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	freezeress: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	crabarbarian: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	wrecksadrill: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	kandelabrum: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	goldeliath: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	wooluster: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	asperitazul: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	taxelmatose: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	aufcorse: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	strechterror: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	kangesa: {
-		tier: "OU",
+		tier: "Petmod",
 	},
-	floetteange: {
-		tier: "OU",
+	angette: {
+		tier: "Petmod",
 	},
 	glimmortis: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	stardem: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	devouress: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	medirvana: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	houndemise: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	clapback: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	abresol: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	clefablehisui: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	skarmorysharpened: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	libreagle: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	shazakazam: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	slowbrosheltered: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	druidevoir: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	valianoble: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	steelixcrystalshards: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	aggrondreadnought: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	auranegade: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	marronaut: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	elphablast: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	grenegade: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	vendette: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	centrojan: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	karaiju: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	dragonitecupid: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	mechatar: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	salamencemoonchild: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	metagrosspaldea: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	gark: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	gemilin: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	scroundrel: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	eldropath: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	zeppelidon: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	mountamel: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	leonid: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	atrociathan: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	staravage: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	mermanacle: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	belloatsom: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	aerodactylpresent: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	surgeelite: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	jingleam: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	chirrupsi: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	hissterica: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	meganiumeden: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	feraligatrcore: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	emboarwarmage: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	abzolution: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	zarchomp: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	paladaura: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	algrake: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	drancestor: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	baxcaliburhisui: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	stagssault: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	scizorgalar: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	beetlbrute: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	xenopede: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	golisopodstalwart: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	tsuraigiri: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	roisaogiri: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	kaisogiri: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	reptarbor: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	blazikenboosted: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	swampertsapphire: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	darkraieldritch: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	dianciecoronation: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 	zeraorablanc: {
-		tier: "OU",
+		tier: "Petmod",
 	},
 };
