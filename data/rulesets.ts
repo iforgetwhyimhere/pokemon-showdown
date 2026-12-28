@@ -3071,25 +3071,6 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 		effectType: 'Rule',
 		name: 'Data Preview',
 		desc: 'When a new Pokemon switches in for the first time, information about its types, stats and Abilities is displayed to both players.',
-		onBattleStart() {
-			for (const side of this.sides) {
-				for (const pokemon of side.pokemon) {
-					const standard = this.dex.mod(`gen${this.gen}`).species.get(pokemon.species.id);
-					if (standard.exists && standard.isNonstandard !== 'Future') {
-						const sameTypes = pokemon.species.types.join('/') === standard.types.join('/');
-						const sameStats = Object.entries(pokemon.species.baseStats).every(
-							([stat, value]) => standard.baseStats[stat as StatID] === value
-						);
-						const sameAbilities = this.gen < 3 || (['0', '1', 'H', 'S'] as const).every(
-							slot => pokemon.species.abilities[slot] === standard.abilities[slot]
-						);
-						if (sameTypes && sameStats && sameAbilities && !pokemon.hasAbility('illusion')) {
-							pokemon.m.unchanged = true;
-						}
-					}
-				}
-			}
-		},
 		onSwitchIn(pokemon) {
 			const species = pokemon.illusion?.species || pokemon.species;
 			const gen = this.gen;
@@ -3145,11 +3126,6 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 			buf += '</span>';
 			buf += '</li>';
 			buf = `<div class="message"><ul class="utilichart">${buf}<li style="clear:both"></li></ul></div>`;
-			if (pokemon.illusion) {
-				this.add('-start', pokemon, 'typechange', pokemon.illusion.getTypes(true).join('/'), '[silent]');
-			} else {
-				this.add('-start', pokemon, 'typechange', pokemon.getTypes(true).join('/'), '[silent]');
-			}
 			this.add(`raw|${buf}`);
 		},
 		onDamagingHit(damage, target, source, move) {

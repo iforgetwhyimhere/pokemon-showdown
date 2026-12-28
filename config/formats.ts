@@ -1485,7 +1485,6 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		ruleset: ['Standard NatDex', 'Data Preview'],
 		banlist: ['ND AG', 'ND Uber', 'Arena Trap', 'Moody', 'Shadow Tag', 'King\'s Rock', 'Light Clay', 'Quick Claw', 'Razor Fang', 'Baton Pass'],
 		onBegin() {
-			this.add('-rule', 'Pet Mod Sprites: Use Pet Mods sprites');
 			this.add(
 				`raw|<div class="broadcast-green"><strong>Welcome to Mega Revolution!</strong><br>You can find our thread and metagame resources <a href="https://www.smogon.com/forums/threads//3778769/" target="_blank">here</a>.` +
 				`<br>Be sure to swing by the <a href="https://play.pokemonshowdown.com/petmods" target="_blank">Pet Mods room</a> to discuss the metagame and participate in roomtours!` +
